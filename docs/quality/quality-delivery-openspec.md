@@ -1,6 +1,6 @@
 # Как работать с OpenSpec: устройство, настройка и примеры
 
-Этот текст дополняет [текст о спецификациях](quality-delivery-specification.md). Там записан общий подход: зачем нужна спецификация, что в неё входит и как её проверяют. Здесь собрано всё, что относится к самому инструменту: как [OpenSpec](https://github.com/Fission-AI/OpenSpec) работает сразу после установки, как его настраивают, и примеры записей, которыми связаны цель, требование, сценарий и тест.
+Этот текст дополняет [текст о требованиях и спецификациях](quality-delivery-requirements.md). Там записан общий подход: зачем нужна спецификация, что в неё входит и как её проверяют. Здесь собрано всё, что относится к самому инструменту: как [OpenSpec](https://github.com/Fission-AI/OpenSpec) работает сразу после установки, как его настраивают, и примеры записей, которыми связаны цель, требование, сценарий и тест.
 
 Термины OpenSpec («возможность», «изменение OpenSpec», «дельта», «архивация» и другие) определены в тексте о спецификациях.
 
@@ -275,7 +275,7 @@ class CancelOrder(private val orders: OrderRepository) {
 
 ### Идентификаторы целей и требований
 
-**Как устроен идентификатор.** Он состоит из префикса и номера: `FR1`, `NFR-R2`. Префикс называет вид записи, номер идёт по порядку внутри своего префикса. Префиксы взяты из английских слов, потому что артефакты ведутся на английском.
+**Как устроен идентификатор.** Он состоит из префикса и номера: `FR1`, `NFR-RE2`. Префикс называет вид записи, номер идёт по порядку внутри своего префикса. Префиксы взяты из английских слов, потому что артефакты ведутся на английском.
 
 **Пример словаря префиксов.** Команда проекта берёт его как есть, меняет или дополняет под свой проект.
 
@@ -294,27 +294,49 @@ class CancelOrder(private val orders: OrderRepository) {
 | Префикс | От каких слов | Что так помечается | Пример записи |
 |---|---|---|---|
 | `FR` | Functional Requirement, функциональное требование | что система делает | `FR1` A customer can cancel an order that has not shipped. |
-| `NFR-<буква>` | Non-Functional Requirement, нефункциональное требование | каким свойством система обладает, выполняя это; буква называет свойство | см. следующую таблицу |
+| `NFR-<код>` | Non-Functional Requirement, нефункциональное требование | каким свойством система обладает, выполняя это; код из двух букв называет свойство | см. следующую таблицу |
+| `BR` | Business Rule, правило предметной области | правило, которое действует независимо от сценария: что чем считается, что запрещено, как что вычисляется. Понятие взято из BABOK, раздел 10.9; префикс предложен, решения по нему нет | `BR1` A customer can cancel only an order that has not shipped. |
 | `UX` | User Experience, опыт пользователя | что человек видит и ожидает от интерфейса, сообщений, настроек | `UX1` The cancel button is absent on a shipped order, not disabled. |
 
-Буквы свойств у нефункциональных требований. Буква — первая буква английского названия свойства:
+Коды свойств у нефункциональных требований. За основу взят список категорий из BABOK (раздел 10.30): он известен специалистам, и его не нужно объяснять заново. Код — две буквы английского названия категории: одной буквы не хватает, потому что на `A`, `C`, `P` и `S` приходится по несколько категорий.
 
-| Префикс | От какого слова | Свойство | Пример записи |
+| Префикс | Категория в BABOK | Что значит | Пример записи |
 |---|---|---|---|
-| `NFR-P` | Performance | скорость и расход ресурсов | `NFR-P1` Cancellation completes within one second. |
-| `NFR-R` | Reliability | надёжность: повторы, продолжение после сбоя, безопасность повторного вызова | `NFR-R1` A repeated cancel request changes nothing. |
-| `NFR-S` | Security | безопасность: права, секреты, границы доступа | `NFR-S1` A customer can cancel only their own order. |
-| `NFR-O` | Observability | наблюдаемость: журналы, события, учёт расходов | `NFR-O1` Every cancellation writes one event naming the order and the reason. |
-| `NFR-A` | Accessibility | доступность интерфейса для людей с ограничениями | `NFR-A1` The cancel dialog is operable from the keyboard alone. |
-| `NFR-C` | Cost | стоимость работы | `NFR-C1` Cancellation makes no paid call to an external service. |
+| `NFR-AV` | Availability, доступность | доля времени, когда система работает и ею можно пользоваться | `NFR-AV1` Cancellation is available 99.9% of the time in a month. |
+| `NFR-CO` | Compatibility, совместимость | работа вместе с соседними системами | `NFR-CO1` Cancellation works with version 2 of the warehouse API. |
+| `NFR-FN` | Functionality, функциональность | пригодность и точность функций | `NFR-FN1` The refund amount is exact to the cent. |
+| `NFR-MA` | Maintainability, ремонтопригодность | лёгкость изменения и исправления | `NFR-MA1` A new cancellation reason is added without a code change. |
+| `NFR-PE` | Performance Efficiency, эффективность работы | скорость и расход ресурсов | `NFR-PE1` 90% of cancellations complete within one second. |
+| `NFR-PO` | Portability, переносимость | лёгкость переноса в другую среду | `NFR-PO1` The service runs unchanged on both supported databases. |
+| `NFR-RE` | Reliability, надёжность | работа без сбоя в заданных условиях; повторы, продолжение после сбоя | `NFR-RE1` A repeated cancel request changes nothing. |
+| `NFR-SC` | Scalability, масштабируемость | способность справляться с ростом нагрузки | `NFR-SC1` Cancellation time holds at ten times the current order volume. |
+| `NFR-SE` | Security, безопасность | защита от случайного и злонамеренного доступа: права, секреты | `NFR-SE1` A customer can cancel only their own order. |
+| `NFR-US` | Usability, удобство использования | лёгкость, с которой пользователь осваивает систему | `NFR-US1` Nine of ten first-time customers cancel an order without opening help. |
+| `NFR-CE` | Certification, сертификация | соответствие стандарту или отраслевому соглашению | `NFR-CE1` Card data handling meets PCI DSS. |
+| `NFR-CM` | Compliance, соответствие нормам | правовые, финансовые и нормативные ограничения | `NFR-CM1` Cancellation records are kept for five years. |
+| `NFR-LO` | Localization, локализация | языки, валюты, законы и обычаи места | `NFR-LO1` The refund amount is shown in the currency of the order. |
+| `NFR-SL` | Service Level Agreements, соглашения об уровне обслуживания | обязательства, утверждённые поставщиком и заказчиком | `NFR-SL1` A cancellation request is answered within the agreed two seconds. |
+| `NFR-EX` | Extensibility, расширяемость | способность принять новую функциональность | `NFR-EX1` A new order state is added without changing cancellation rules. |
+
+Наши дополнения к списку BABOK. В BABOK этих категорий нет, а при работе с агентом они нужны:
+
+| Префикс | От какого слова | Что значит | Пример записи |
+|---|---|---|---|
+| `NFR-OB` | Observability, наблюдаемость | журналы, события, учёт расходов | `NFR-OB1` Every cancellation writes one event naming the order and the reason. |
+| `NFR-AC` | Accessibility, доступность интерфейса | работа с интерфейсом для людей с ограничениями | `NFR-AC1` The cancel dialog is operable from the keyboard alone. |
+| `NFR-CS` | Cost, стоимость работы | расходы на работу системы | `NFR-CS1` Cancellation makes no paid call to an external service. |
+
+Русские названия категорий взяты из перевода BABOK, английские записаны по памяти и с английским изданием не сверены.
 
 Решения в `design.md` помечаются отдельно: `D1`, `D2` (Decision, решение).
 
 **Правила словаря.**
 
-- **Одна буква — одно свойство.** В двух проектах, с которых снят пример, `NFR-R` значил разное: в одном надёжность (Reliability), в другом адаптивность вёрстки (Responsive). Внутри проекта это недопустимо. Если на одну букву претендуют два свойства, то второе получает другую букву или две буквы, например `NFR-RS`.
+- **Основа — известный список, свои поправки — дополнением.** Категории берутся из BABOK. То, чего в нём нет, добавляется отдельной таблицей с пояснением, зачем оно нужно. Так новому участнику достаточно знать BABOK и прочитать короткий список дополнений.
+- **Один код — одно свойство.** В двух проектах, с которых снят пример, `NFR-R` значил разное: в одном надёжность (Reliability), в другом адаптивность вёрстки (Responsive). Внутри проекта это недопустимо. Двухбуквенные коды снимают большинство таких совпадений.
+- **«Доступность» бывает двух видов.** В BABOK это доля времени, когда система работает: `NFR-AV`. Доступность интерфейса для людей с ограничениями — другое свойство и другое дополнение: `NFR-AC`.
 - **Словарь закрыт.** Префикс, которого в словаре нет, отвергает проверка обвязки. Новый префикс сначала добавляется в словарь.
-- **Берутся только нужные свойства.** Проекту без интерфейса не нужен `NFR-A`. При этом в каждом изменении OpenSpec автор проходит по всем свойствам словаря и решает, применимо ли каждое.
+- **Берутся только нужные свойства.** Проекту без интерфейса не нужен `NFR-AC`. При этом в каждом изменении OpenSpec автор проходит по всем свойствам словаря и решает, применимо ли каждое.
 - **Словарь лежит в правилах для `proposal.md`:** в `rules.proposal` или в файле правил, на который они ссылаются. Так агент получает его при каждой записи `proposal.md`.
 
 **Правила нумерации.**
@@ -324,7 +346,7 @@ class CancelOrder(private val orders: OrderRepository) {
 
 **Какие идентификаторы участвуют в цепочке.**
 
-- На `FR`, `NFR-*` и `UX` ссылается строка `**Implements**:` требования в спецификации. Туда же попадает `M`, если требование в спецификации появилось ради метрики.
+- На `FR`, `NFR-*`, `BR` и `UX` ссылается строка `**Implements**:` требования в спецификации. Туда же попадает `M`, если требование в спецификации появилось ради метрики.
 - На `G` ссылается требование в `proposal.md`: цель названа в скобках после идентификатора, `**FR1** (G1)`.
 - `NG`, `U`, `Q` и `D` нужны, чтобы на запись можно было сослаться из ревью, задачи или другого изменения OpenSpec. Проверки цепочки их не требуют.
 
@@ -612,37 +634,4 @@ export async function cancelOrder(orderId: OrderId): Promise<CancelResult> { …
 
 ## Источники
 
-**OpenSpec**
-- [Репозиторий OpenSpec](https://github.com/Fission-AI/OpenSpec)
-- Схема по умолчанию: `schemas/spec-driven/schema.yaml` и шаблоны рядом с ней
-- Тексты навыков: `skills/openspec-*/SKILL.md`
-- Набор навыков по умолчанию: `src/core/profiles.ts`
-- Правила проверки формы: `src/core/validation/constants.ts`, `src/core/validation/validator.ts`
-- Подсчёт текста требования: `src/core/parsers/requirement-text.ts`
-- Что отдаёт программа агенту: `docs/agent-contract.md`
-
-**Как настраивают OpenSpec**
-- OpenSpec: `docs-lab/customize/`, `src/core/lifecycle.ts`, `openspec/specs/lifecycle-actions/spec.md`
-- [OpenSpec: страница сообщества](https://openspec.dev/docs/community)
-- [OpenSpec: PR 2305, Lifecycle actions](https://github.com/Fission-AI/OpenSpec/pull/2305)
-- [OpenSpec: PR 887](https://github.com/Fission-AI/OpenSpec/pull/887)
-- [OpenSpec: issue 1910](https://github.com/Fission-AI/OpenSpec/issues/1910)
-- [intent-driven: OpenSpec custom schemas](https://intent-driven.dev/blog/2026/02/12/openspec-custom-schemas/)
-- [jikkujoyce/openspec-schemas, anvil](https://github.com/jikkujoyce/openspec-schemas/tree/main/schemas/anvil)
-- [sh1ny/specwright](https://github.com/sh1ny/specwright/tree/main/schemas/specwright)
-- [openspec-guard](https://github.com/guillaume-flambard/spec-guard)
-- [spec-ctx](https://github.com/sonqh/spec-ctx)
-- [codecicada/openspec-steward](https://github.com/codecicada/openspec-steward)
-- [besthub: схема под TDD](https://besthub.dev/articles/embedding-superpowers-tdd-with-openspec-schema-3-injection-points-4-layers-half-effective-4e9cd535af89)
-
-**Gherkin в Markdown и порождение feature-файлов**
-- [Cucumber: Markdown with Gherkin](https://github.com/cucumber/gherkin/blob/main/MARKDOWN_WITH_GHERKIN.md)
-- [Cucumber Gherkin: разбор Markdown, исходник](https://github.com/cucumber/gherkin/blob/main/javascript/src/GherkinInMarkdownTokenMatcher.ts)
-- [cucumber-js: журнал изменений](https://github.com/cucumber/cucumber-js/blob/main/CHANGELOG.md)
-- [Cucumber Gherkin: issue 766](https://github.com/cucumber/gherkin/issues/766)
-- [quickpickle: issue 65](https://github.com/dnotes/quickpickle/issues/65)
-- [playwright-bdd](https://github.com/vitalets/playwright-bdd)
-- [vitest-cucumber](https://github.com/amiceli/vitest-cucumber)
-- [OpenSpec: issue 508](https://github.com/Fission-AI/OpenSpec/issues/508)
-- [OpenSpec: issue 987](https://github.com/Fission-AI/OpenSpec/issues/987)
-- OpenSpec 2.3.0: `src/core/parsers/requirement-text.ts`, шаблоны `BOLD_TRIGGER_STEP` и `BARE_TRIGGER_STEP`
+Источники вынесены в отдельный файл: [sources.md](sources.md), раздел «Как работать с OpenSpec: устройство, настройка и примеры».

@@ -1,6 +1,6 @@
 # Подход к качественной поставке: как писать верно без возврата к человеку
 
-Этот текст описывает способ работы, при котором агент делает задачу верно, а проверки страхуют результат, а не служат основным источником исправлений. Что такое качественная поставка и чем её доказывают, сказано в [определении](quality-delivery-definition.md). Здесь сказано, как к ней прийти дёшево. Как готовить спецификацию, по которой работает агент, сказано в [отдельном тексте](quality-delivery-specification.md).
+Этот текст описывает способ работы, при котором агент делает задачу верно, а проверки страхуют результат, а не служат основным источником исправлений. Что такое качественная поставка и чем её доказывают, сказано в [определении](quality-delivery-definition.md). Здесь сказано, как к ней прийти дёшево. Как готовить спецификацию, по которой работает агент, сказано в [отдельном тексте](quality-delivery-requirements.md).
 
 Коды вида Я7, К2, Н28, С5 отсылают к критериям определения.
 
@@ -76,7 +76,7 @@
 | Сценарии как критерии приёмки | однозначный ответ, работает ли поведение (Я1) | BDD |
 | Несколько примеров на сценарий | под один пример код легко подогнать | BDD |
 | Раздел «чего не делаем» в описании изменения | агент не делает того, о чём не просили | исследования лишних действий агентов |
-| Проверка спецификации до кода | противоречие найдено раньше, чем написана первая строка | [текст о спецификациях](quality-delivery-specification.md) |
+| Проверка спецификации до кода | противоречие найдено раньше, чем написана первая строка | [текст о требованиях и спецификациях](quality-delivery-requirements.md) |
 | Место значения определяется его видом | значения не зашиваются в код и не разносятся по настройкам без нужды (К5, Я17) | практика работы с настройками |
 | Оспаривание задачи до начала работы | лишнее не строится | Ponytail |
 | Лестница перед написанием кода | меньше кода, меньше мест для ошибки (К5, К7, Я9) | Ponytail |
@@ -135,7 +135,7 @@
 
 Если мутация осталась незамеченной, то агент сначала проверяет, нужен ли этот код вообще, и только потом дописывает тест.
 
-У агента есть разрешённый способ остановиться: если тест или сценарий противоречит задаче, то он прекращает работу и сообщает об этом. Порядок остановки и проверки, которые убирают её причины заранее, описаны в [тексте о спецификациях](quality-delivery-specification.md).
+У агента есть разрешённый способ остановиться: если тест или сценарий противоречит задаче, то он прекращает работу и сообщает об этом. Порядок остановки и проверки, которые убирают её причины заранее, описаны в [тексте о требованиях и спецификациях](quality-delivery-requirements.md).
 
 ### Код
 
@@ -415,7 +415,7 @@
 | Глубокие иерархии и интерфейсы с одной реализацией вне границы ввода-вывода | код без смысла, расход контекста агента |
 | Выносить в настройки всё подряд | лишние настройки труднее сопровождать, чем значение в коде |
 | Требовать на каждой попытке определённую долю покрытия | порождает тесты ради покрытия |
-| Запрещать любое число без имени во всех проектах | много ложных срабатываний; оставлено выбором проекта |
+| Запрещать любое число без имени во всех проектах | много ложных срабатываний; оставлено выбором команды проекта |
 | Удалять тесты автоматически | лишний по набору мутаций тест может всё равно точнее указывать место поломки; решает второй читатель или владелец пути |
 | Складывать длинный список параметров в один безликий объект | проблема остаётся, линтер перестаёт её видеть |
 | Добиваться качества кода одной инструкцией | улучшает первый результат, но не останавливает ухудшение от правки к правке |
@@ -424,74 +424,4 @@
 
 ## Источники
 
-**Работа с агентами**
-- [Бёкелер, Harness engineering for coding agent users](https://martinfowler.com/articles/harness-engineering.html)
-- [OpenAI, Harness engineering](https://openai.com/index/harness-engineering/)
-- [Stripe, Minions, часть 2](https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents-part-2)
-- [Anthropic, Claude Code best practices](https://code.claude.com/docs/en/best-practices)
-- [Anthropic, Building effective agents](https://www.anthropic.com/engineering/building-effective-agents)
-- [Anthropic, Effective context engineering](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)
-- [Anthropic, Harness design for long-running apps](https://www.anthropic.com/engineering/harness-design-long-running-apps)
-- [Ponytail, SKILL.md](https://raw.githubusercontent.com/DietrichGebert/ponytail/master/skills/ponytail/SKILL.md)
-
-**Спецификации, сценарии, тесты**
-- [OpenSpec](https://github.com/Fission-AI/OpenSpec)
-- [BDD и SDD с OpenSpec](https://intent-driven.dev/blog/2026/07/17/behavior-driven-development-sdd-openspec/)
-- [TDD inside the agent loop](https://martinfowler.com/articles/exploring-gen-ai/tdd-in-the-agent-loop.html)
-- [Nagappan и др., TDD в Microsoft и IBM](https://doi.org/10.1007/s10664-008-9062-z)
-- [Test-Driven Development for Code Generation](https://arxiv.org/abs/2402.13521v2)
-- [Practical Mutation Testing at Scale](https://arxiv.org/abs/2102.11378v2)
-
-**Предметная модель**
-- [DDD starter modelling process](https://github.com/ddd-crew/ddd-starter-modelling-process)
-- [Bounded Context Canvas](https://github.com/ddd-crew/bounded-context-canvas)
-- [Context mapping](https://github.com/ddd-crew/context-mapping)
-- [Фаулер, Ubiquitous Language](https://martinfowler.com/bliki/UbiquitousLanguage.html)
-- [Фаулер, Bounded Context](https://martinfowler.com/bliki/BoundedContext.html)
-
-**Архитектура**
-- [Architecture for AI Agents: Which Patterns Actually Work?](https://codemyspec.com/blog/agentic-architecture)
-- [Skeleton architecture, InfoQ](https://infoq.com/articles/skeleton-architecture/)
-- [Can AI Agents Generate Microservices?](https://arxiv.org/abs/2603.09004)
-- [Shopify, A Packwerk Retrospective](https://shopify.engineering/a-packwerk-retrospective)
-- [Segment, Goodbye Microservices](https://www.twilio.com/en-us/blog/developers/best-practices/goodbye-microservices/)
-- [Patterns for trusted base, MIT](https://dspace.mit.edu/bitstream/1721.1/86918/1/Jackson_Patterns%20for.pdf)
-- [microservices.io, Transactional outbox](https://microservices.io/patterns/data/transactional-outbox)
-- [AWS, Timeouts, retries and backoff with jitter](https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter)
-- [Azure, Cloud Design Patterns](https://learn.microsoft.com/en-ca/azure/architecture/patterns)
-- [Event Sourcing is Hard](https://chriskiehl.com/article/event-sourcing-is-hard)
-
-**Выборочный прогон и границы**
-- [Stripe, Selective Test Execution](https://stripe.dev/blog/selective-test-execution-at-stripe-fast-ci-for-a-50m-line-ruby-monorepo)
-- [Anthropic, test impact analysis](https://claude.com/blog/agentic-coding-is-straining-ci-heres-how-we-scaled-test-impact-analysis-at-anthropic)
-- [The Rise of Test Impact Analysis](https://martinfowler.com/articles/rise-test-impact-analysis.html)
-- [Pact, Convince me](https://docs.pact.io/faq/convinceme)
-
-**Подгонка под проверку, лишний код и лишние тесты**
-- [ImpossibleBench](https://arxiv.org/abs/2510.20270)
-- [SpecBench](https://arxiv.org/pdf/2605.21384)
-- [Building to the Test](https://arxiv.org/pdf/2606.28430)
-- [Specification Satisficing in Coding Agents](https://arxiv.org/pdf/2611.16289)
-- [SlopCodeBench](https://arxiv.org/abs/2603.24755)
-- [AI-Generated Smells](https://arxiv.org/html/2605.02741v1)
-- [Mutation-Guided LLM-based Test Generation at Meta](https://arxiv.org/abs/2501.12862)
-- [Test Smells in LLM-Generated Unit Tests](https://arxiv.org/abs/2410.10628)
-- [Google, Test Behaviors, Not Methods](https://testing.googleblog.com/2014/04/testing-on-toilet-test-behaviors-not.html)
-- [Google, Code Coverage Best Practices](https://testing.googleblog.com/2020/08/code-coverage-best-practices.html)
-- [Kent Beck, Composable Tests](https://newsletter.kentbeck.com/p/composable-tests)
-
-**Значения, параметры и вызовы библиотек**
-- [Make hard-coding your default choice](https://enterprisecraftsmanship.com/posts/make-hard-coding-your-default-choice/)
-- [ESLint, no-magic-numbers](https://eslint.org/docs/rules/no-magic-numbers)
-- [ESLint, max-params](https://eslint.org/docs/rules/max-params)
-- [Pylint, too-many-positional-arguments](https://pylint.readthedocs.io/en/v3.3.9/user_guide/messages/refactor/too-many-positional-arguments.html)
-- [Refactoring Guru, Long Parameter List](https://refactoring.guru/smells/long-parameter-list)
-- [thoughtbot, Long Parameter List](https://thoughtbot.com/ruby-science/long-parameter-list.html)
-- [Tornhill, Refactoring Control Coupling](https://adamtornhill.substack.com/p/hidden-design-decisions-refactoring)
-- [LLMs Meet Library Evolution](https://arxiv.org/abs/2406.09834v3)
-
-**Автоматы состояний**
-- [Stately, Why state machines](https://stately.ai/docs/xstate/v6/why-state-machines)
-- [Designing with types: representing states](https://fsharpforfunandprofit.com/posts/designing-with-types-representing-states/)
-- [Hypothesis, Stateful testing](https://hypothesis.readthedocs.io/en/latest/_sources/stateful.rst.txt)
-- [Red Gate, State transition constraints](https://www.red-gate.com/simple-talk/databases/theory-and-design/state-transition-constraints-2/)
+Источники вынесены в отдельный файл: [sources.md](sources.md), раздел «Подход к качественной поставке: как писать верно без возврата к человеку».

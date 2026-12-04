@@ -1,0 +1,413 @@
+# Источники к текстам о качественной поставке
+
+Это справочник. Здесь собраны источники, на которые опираются тексты папки `docs/quality/`. Они вынесены из самих текстов, чтобы те были короче.
+
+**Как устроен файл.** На каждый текст отведён свой раздел, внутри него источники сгруппированы по темам этого текста. Один источник может встречаться в нескольких разделах: списки не сводились, чтобы было видно, на что опирается каждый текст.
+
+**Разделы.**
+
+- [Подход к качественной поставке: как писать верно без возврата к человеку](quality-delivery-approach.md)
+- [Как писать требования и спецификации вместе с агентом](quality-delivery-requirements.md)
+- [Как работать с OpenSpec: устройство, настройка и примеры](quality-delivery-openspec.md)
+- [Как прорабатывать архитектуру и структуру кода вместе с агентом](quality-delivery-design.md)
+- [С какими проблемами сталкиваются в коде, написанном агентом](agent-code-problems.md)
+- [С какими проблемами сталкиваются в требованиях и спецификациях](requirements-problems.md)
+- [Инструменты для работы с требованиями](tools/README.md)
+
+---
+
+## Подход к качественной поставке: как писать верно без возврата к человеку
+
+Текст: [quality-delivery-approach.md](quality-delivery-approach.md).
+
+**Работа с агентами**
+- [Бёкелер, Harness engineering for coding agent users](https://martinfowler.com/articles/harness-engineering.html)
+- [OpenAI, Harness engineering](https://openai.com/index/harness-engineering/)
+- [Stripe, Minions, часть 2](https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents-part-2)
+- [Anthropic, Claude Code best practices](https://code.claude.com/docs/en/best-practices)
+- [Anthropic, Building effective agents](https://www.anthropic.com/engineering/building-effective-agents)
+- [Anthropic, Effective context engineering](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)
+- [Anthropic, Harness design for long-running apps](https://www.anthropic.com/engineering/harness-design-long-running-apps)
+- [Ponytail, SKILL.md](https://raw.githubusercontent.com/DietrichGebert/ponytail/master/skills/ponytail/SKILL.md)
+
+**Спецификации, сценарии, тесты**
+- [OpenSpec](https://github.com/Fission-AI/OpenSpec)
+- [BDD и SDD с OpenSpec](https://intent-driven.dev/blog/2026/07/17/behavior-driven-development-sdd-openspec/)
+- [TDD inside the agent loop](https://martinfowler.com/articles/exploring-gen-ai/tdd-in-the-agent-loop.html)
+- [Nagappan и др., TDD в Microsoft и IBM](https://doi.org/10.1007/s10664-008-9062-z)
+- [Test-Driven Development for Code Generation](https://arxiv.org/abs/2402.13521v2)
+- [Practical Mutation Testing at Scale](https://arxiv.org/abs/2102.11378v2)
+
+**Предметная модель**
+- [DDD starter modelling process](https://github.com/ddd-crew/ddd-starter-modelling-process)
+- [Bounded Context Canvas](https://github.com/ddd-crew/bounded-context-canvas)
+- [Context mapping](https://github.com/ddd-crew/context-mapping)
+- [Фаулер, Ubiquitous Language](https://martinfowler.com/bliki/UbiquitousLanguage.html)
+- [Фаулер, Bounded Context](https://martinfowler.com/bliki/BoundedContext.html)
+
+**Архитектура**
+- [Architecture for AI Agents: Which Patterns Actually Work?](https://codemyspec.com/blog/agentic-architecture)
+- [Skeleton architecture, InfoQ](https://infoq.com/articles/skeleton-architecture/)
+- [Can AI Agents Generate Microservices?](https://arxiv.org/abs/2603.09004)
+- [Shopify, A Packwerk Retrospective](https://shopify.engineering/a-packwerk-retrospective)
+- [Segment, Goodbye Microservices](https://www.twilio.com/en-us/blog/developers/best-practices/goodbye-microservices/)
+- [Patterns for trusted base, MIT](https://dspace.mit.edu/bitstream/1721.1/86918/1/Jackson_Patterns%20for.pdf)
+- [microservices.io, Transactional outbox](https://microservices.io/patterns/data/transactional-outbox)
+- [AWS, Timeouts, retries and backoff with jitter](https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter)
+- [Azure, Cloud Design Patterns](https://learn.microsoft.com/en-ca/azure/architecture/patterns)
+- [Event Sourcing is Hard](https://chriskiehl.com/article/event-sourcing-is-hard)
+
+**Выборочный прогон и границы**
+- [Stripe, Selective Test Execution](https://stripe.dev/blog/selective-test-execution-at-stripe-fast-ci-for-a-50m-line-ruby-monorepo)
+- [Anthropic, test impact analysis](https://claude.com/blog/agentic-coding-is-straining-ci-heres-how-we-scaled-test-impact-analysis-at-anthropic)
+- [The Rise of Test Impact Analysis](https://martinfowler.com/articles/rise-test-impact-analysis.html)
+- [Pact, Convince me](https://docs.pact.io/faq/convinceme)
+
+**Подгонка под проверку, лишний код и лишние тесты**
+- [ImpossibleBench](https://arxiv.org/abs/2510.20270)
+- [SpecBench](https://arxiv.org/pdf/2605.21384)
+- [Building to the Test](https://arxiv.org/pdf/2606.28430)
+- [Specification Satisficing in Coding Agents](https://arxiv.org/pdf/2611.16289)
+- [SlopCodeBench](https://arxiv.org/abs/2603.24755)
+- [AI-Generated Smells](https://arxiv.org/html/2605.02741v1)
+- [Mutation-Guided LLM-based Test Generation at Meta](https://arxiv.org/abs/2501.12862)
+- [Test Smells in LLM-Generated Unit Tests](https://arxiv.org/abs/2410.10628)
+- [Google, Test Behaviors, Not Methods](https://testing.googleblog.com/2014/04/testing-on-toilet-test-behaviors-not.html)
+- [Google, Code Coverage Best Practices](https://testing.googleblog.com/2020/08/code-coverage-best-practices.html)
+- [Kent Beck, Composable Tests](https://newsletter.kentbeck.com/p/composable-tests)
+
+**Значения, параметры и вызовы библиотек**
+- [Make hard-coding your default choice](https://enterprisecraftsmanship.com/posts/make-hard-coding-your-default-choice/)
+- [ESLint, no-magic-numbers](https://eslint.org/docs/rules/no-magic-numbers)
+- [ESLint, max-params](https://eslint.org/docs/rules/max-params)
+- [Pylint, too-many-positional-arguments](https://pylint.readthedocs.io/en/v3.3.9/user_guide/messages/refactor/too-many-positional-arguments.html)
+- [Refactoring Guru, Long Parameter List](https://refactoring.guru/smells/long-parameter-list)
+- [thoughtbot, Long Parameter List](https://thoughtbot.com/ruby-science/long-parameter-list.html)
+- [Tornhill, Refactoring Control Coupling](https://adamtornhill.substack.com/p/hidden-design-decisions-refactoring)
+- [LLMs Meet Library Evolution](https://arxiv.org/abs/2406.09834v3)
+
+**Автоматы состояний**
+- [Stately, Why state machines](https://stately.ai/docs/xstate/v6/why-state-machines)
+- [Designing with types: representing states](https://fsharpforfunandprofit.com/posts/designing-with-types-representing-states/)
+- [Hypothesis, Stateful testing](https://hypothesis.readthedocs.io/en/latest/_sources/stateful.rst.txt)
+- [Red Gate, State transition constraints](https://www.red-gate.com/simple-talk/databases/theory-and-design/state-transition-constraints-2/)
+
+---
+
+## Как писать требования и спецификации вместе с агентом
+
+Текст: [quality-delivery-requirements.md](quality-delivery-requirements.md).
+
+Источники по OpenSpec перечислены в разделе о работе с OpenSpec ниже.
+
+**Зачем нужна спецификация**
+- [ISO/IEC/IEEE 29148:2018, предпросмотр](https://cdn.standards.iteh.ai/samples/72089/62bb2ea1ef8b4f33a80d984f826267c1/ISO-IEC-IEEE-29148-2018.pdf)
+- [Brooks, No Silver Bullet](https://worrydream.com/refs/Brooks_1986_-_No_Silver_Bullet.pdf)
+- [Parnas, Clements: A Rational Design Process: How and Why to Fake It](https://userweb.cs.txstate.edu/~rp31/papers/Fake_it.pdf)
+- [Meyer, On Formalism in Specifications](https://se.inf.ethz.ch/~meyer/publications/ieee/formalism.pdf)
+- [Spolsky, Painless Functional Specifications](https://www.joelonsoftware.com/2000/10/02/painless-functional-specifications-part-1-why-bother/)
+- [Ambig-SWE](https://arxiv.org/abs/2502.13069)
+- [ImpossibleBench](https://arxiv.org/abs/2510.20270)
+- [Evaluating AGENTS.md](https://arxiv.org/abs/2602.11988)
+- [Claude Code: best practices](https://code.claude.com/docs/en/best-practices)
+- [Marmelab: Spec-Driven Development: The Waterfall Strikes Back](https://marmelab.com/blog/2025/11/12/spec-driven-development-waterfall-strikes-back.html)
+
+**Требования и спецификация среди других документов**
+- [Böckeler: SDD, три инструмента](https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html)
+- [spec-kit](https://github.com/github/spec-kit/blob/main/spec-driven.md)
+- [Kiro: specs](https://kiro.dev/docs/specs/)
+- [BMAD](https://docs.bmad-method.org/)
+- [ai-dev-tasks](https://github.com/snarktank/ai-dev-tasks)
+- [Thoughtworks Radar: spec-driven development](https://www.thoughtworks.com/radar/techniques/spec-driven-development)
+- [Scott Logic: spec-kit на практике](https://blog.scottlogic.com/2025/11/26/putting-spec-kit-through-its-paces-radical-idea-or-reinvented-waterfall.html)
+- [InfoQ: When Spec-Driven Development Pays Off](https://www.infoq.com/articles/when-spec-driven-development-pays-off/)
+- [Исследование применения SDD](https://arxiv.org/abs/2608.25202)
+- [ESEM 2026: качество спецификации и дефекты](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ESEM.2026.84)
+- [Product requirements document](https://en.wikipedia.org/wiki/Product_requirements_document)
+- [Cagan, Revisiting the Product Spec](https://www.svpg.com/revisiting-the-product-spec/)
+- [Nygard, Documenting Architecture Decisions](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions)
+- [MADR](https://adr.github.io/madr/)
+- [AWS: процесс ADR](https://docs.aws.amazon.com/prescriptive-guidance/latest/architectural-decision-records/adr-process.html)
+- [O'Reilly: Coding Agents Love Decision Records](https://www.oreilly.com/radar/coding-agents-love-decision-records/)
+- [Amplitude: North Star metric](https://amplitude.com/blog/product-north-star-metric)
+- [Working Backwards: PR/FAQ](https://workingbackwards.com/resources/working-backwards-pr-faq/)
+- [Shape Up: Write the Pitch](https://basecamp.com/shapeup/1.5-chapter-06)
+- [Design Docs at Google](https://www.industrialempathy.com/posts/design-docs-at-google/)
+- [Rust RFC, шаблон](https://github.com/rust-lang/rfcs/blob/master/0000-template.md)
+- [Readme Driven Development](https://tom.preston-werner.com/2010/08/23/readme-driven-development.html)
+
+**Документ-ориентир, PRD и сокращения**
+- [Cagan, Product Vision FAQ](https://www.svpg.com/product-vision-faq/)
+- [Larson, Engineering strategy](https://lethain.com/engineering-strategy/)
+- [LeadDev: техническое видение](https://leaddev.com/technical-direction/clear-technical-vision-is-the-key-for-aligned-growth)
+- [Amplitude: North Star](https://amplitude.com/blog/product-north-star-metric)
+- [Руководство по документу North Star](https://hanfour.github.io/pm-workspace-kit/docs/guides/authoring-north-star)
+- [crystl: NORTH-STAR.md](https://crystl.dev/docs/north-star.md)
+- [Kiro: steering](https://kiro.dev/docs/steering/)
+- [Product requirements document](https://en.wikipedia.org/wiki/Product_requirements_document)
+- [Atlassian: шаблон PRD](https://www.atlassian.com/software/confluence/templates/product-requirements)
+- [ai-dev-tasks: create-prd](https://github.com/snarktank/ai-dev-tasks/blob/main/create-prd.md)
+- [PRD, MRD, BRD и соседние документы](https://clickhelp.com/clickhelp-technical-writing-blog/prd-vs-mrd-brd-tech-spec-and-user-stories-whats-the-difference/)
+- [Nygard, Documenting Architecture Decisions](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions)
+- [MADR](https://adr.github.io/madr/)
+- [RFC 8700](https://www.rfc-editor.org/rfc/rfc8700.html)
+- [EARS](https://alistairmavin.com/ears/)
+- [Wake, INVEST](https://xp123.com/invest-in-good-stories-and-smart-tasks/)
+- [North, Introducing BDD](https://dannorth.net/blog/introducing-bdd/)
+
+**Общие практики написания требований**
+- [Naming the Pain in Requirements Engineering](https://arxiv.org/abs/1611.10288)
+- [Wiegers, 10 Requirements Traps to Avoid](https://www.cs.hmc.edu/~markk/SWE_copies/reqtraps.html)
+- [ISO/IEC/IEEE 29148:2018, предпросмотр](https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiecieee29148{ed2.0}en.pdf)
+- [INCOSE Guide to Writing Requirements, сводный лист](https://www.incose.org/docs/default-source/working-groups/requirements-wg/guidetowritingrequirements/incose_rwg_gtwr_v4_summary_sheet.pdf)
+- [Easy Approach to Requirements Syntax](https://en.wikipedia.org/wiki/Easy_Approach_to_Requirements_Syntax)
+- [Volere: атомарные требования](https://www.cse.chalmers.se/~feldt/courses/reqeng/robertson_on_atomic_requirements_in_volere.pdf)
+- [Gilb, How to Quantify Quality](https://accu.org/journals/overload/13/70/gilb_299)
+- BABOK v3, русский перевод: разделы 2.3 (схема классификации требований), 4.3 (подтверждение результатов выявления), 5.1 (трассировка), 5.2 (поддержание требований), 5.4 (оценка изменений), 7.2 (верификация), 7.3 (валидация), 10.9 (анализ бизнес-правил), 10.26 (отслеживание вопросов), 10.30 (анализ нефункциональных требований), 10.40 (анализ корневых причин), 10.41 (моделирование границ)
+- [BABOK: Verify Requirements, учебное руководство](https://open-exam-prep.com/study-guides/cbap/requirements-analysis-and-design-definition/verify-requirements)
+- [IIBA: виды требований](https://www.iiba.org/contentassets/38e412c7b77d456297d953de5bf5ca61/requirement-types-infograph.pdf)
+- [Rapid quality assurance with Requirements Smells](https://arxiv.org/abs/1611.08847)
+- [Specification by example](https://www.wikipedia.org/wiki/Specification_by_example)
+- [Introducing Example Mapping](https://cucumber.io/blog/example-mapping-introduction)
+- [How to write a good spec for AI agents](https://addyosmani.com/blog/good-spec/)
+- [Spec-Driven Development: From Code to Contract](https://arxiv.org/html/2602.00180)
+- [Ambig-SWE](https://arxiv.org/html/2502.13069v3)
+- [The Leprechauns of Software Engineering](https://leanpub.com/leprechauns)
+- [Are Delayed Issues Harder to Resolve?](https://ar5iv.arxiv.org/html/1609.04886)
+
+**Практики agile**
+- [Principles behind the Agile Manifesto](https://agilemanifesto.org/principles)
+- [The 2020 Scrum Guide](https://www.scrumguides.org/scrum-guide.html)
+- [Agile Alliance: Definition of Ready](https://www.agilealliance.org/glossary/definition-of-ready/)
+- [GitLab Handbook: Good User Stories](https://handbook.gitlab.com/handbook/customer-experience/professional-services-engineering/professional-services-delivery-methodology/good-user-stories/)
+- [NN/g: User Story Mapping](https://www.nngroup.com/articles/user-story-mapping/)
+- [Improving agile requirements: the Quality User Story framework and tool](https://link.springer.com/article/10.1007/s00766-016-0250-x)
+
+**Приёмы DDD**
+- [Fowler, Bounded Context](https://martinfowler.com/bliki/BoundedContext.html)
+- [Open Group: DDD Strategic Patterns](https://pubs.opengroup.org/architecture/o-aa-standard/DDD-strategic-patterns.html)
+- [InfoQ: Strategic Domain Driven Design with Context Mapping](https://www.infoq.com/articles/ddd-contextmapping)
+- [Event storming](https://en.wikipedia.org/wiki/Event_storming)
+- [Domain Storytelling, книга](https://www.oreilly.com/library/view/domain-storytelling-a/9780137458974/)
+- [Automating Domain-Driven Design: Experience with a Prompting Framework](https://arxiv.org/abs/2603.26244)
+- [Domain-Driven Design in Software Development: A Systematic Literature Review](https://arxiv.org/abs/2310.01905v4)
+
+**Нужна ли изменению дельта**
+- OpenSpec 2.3.0: `schemas/spec-driven/schema.yaml` и `schemas/spec-driven/templates/proposal.md`, правило о `skip_specs`
+- [OpenSpec 0.9.0, шаблон указаний агенту: когда предложение не нужно](https://cdn.jsdelivr.net/npm/@fission-ai/openspec@0.9.0/dist/core/templates/agents-template.js)
+- [OpenSpec: метаданные изменения](https://openspec.dev/docs/configuration/change-metadata)
+
+**Объём спецификаций**
+- [Scott Logic: spec-kit на практике](https://blog.scottlogic.com/2025/11/26/putting-spec-kit-through-its-paces-radical-idea-or-reinvented-waterfall.html)
+- [spec-kit: issue 1174](https://github.com/github/spec-kit/issues/1174)
+- [OpenSpec: issue 2215](https://github.com/Fission-AI/OpenSpec/issues/2215)
+- [Evaluating AGENTS.md](https://arxiv.org/html/2602.11988)
+- [IFScale: сколько указаний соблюдает модель](https://arxiv.org/abs/2507.11538)
+- [Chroma: Context Rot](https://research.trychroma.com/context-rot)
+- [Недосказанные запросы](https://arxiv.org/abs/2505.13360v1)
+- [Kiro: Quick Spec](https://kiro.dev/docs/specs/quick-spec/)
+- [BMAD: Quick Flow](https://docs.bmad-method.org/explanation/quick-flow)
+- [Google: Small CLs](https://google.github.io/eng-practices/review/developer/small-cls.html)
+- [SmartBear: best practices for peer code review](https://smartbear.com/learn/code-review/best-practices-for-peer-code-review/)
+- [Claude Code: memory](https://code.claude.com/docs/en/memory)
+- [Ambler: Agile documentation](https://agilemodeling.com/essays/agileDocumentationBestPractices.htm)
+- [Wirfs-Brock: Barely good enough doesn't cut it](https://wirfs-brock.com/blog/2006/09/29/barely-good-enough-doesnt-cut-it)
+- [Constrained Chain-of-Thought](https://arxiv.org/abs/2407.19825)
+- [Chain of Density](https://arxiv.org/abs/2309.04269)
+
+**Разрешающий агент вместо вызова человека**
+- [Claude Code auto mode](https://www.anthropic.com/engineering/claude-code-auto-mode)
+- [Measuring agent autonomy](https://www.anthropic.com/research/measuring-agent-autonomy)
+- [spec-kit: specify](https://raw.githubusercontent.com/github/spec-kit/main/templates/commands/specify.md)
+- [spec-kit: clarify](https://raw.githubusercontent.com/github/spec-kit/main/templates/commands/clarify.md)
+- [Decision Ledger](https://mcpmarket.com/tools/skills/decision-ledger-1)
+- [Agent-safe DevOps: LOG / REVIEW / BLOCK](https://dev.to/tamizuddin/agent-safe-devops-building-human-in-the-loop-gates-for-autonomous-ai-coding-pipelines-39oo)
+- [Stack Overflow Blog: an operating system for coding agents, part 6](https://stackoverflow.blog/2026/10/07/part-6-an-operating-system-for-coding-agents-the-disciplined-build/)
+- [Devin 2.1](https://cognition.ai/blog/devin-2-1)
+- [Fowler, Ship / Show / Ask](https://martinfowler.com/articles/ship-show-ask.html)
+- [Andon cord: stop-the-line myth](https://www.leanblog.org/2026/06/andon-cord-stop-the-line-myth/)
+- [Ambig-SWE](https://arxiv.org/abs/2502.13069)
+- [Correlated errors in large language models](https://arxiv.org/abs/2506.07962)
+- [Работа о нагрузке на ревьюера](https://arxiv.org/abs/2606.08919)
+- [Траектории агента как свидетельство](https://arxiv.org/abs/2611.22323)
+- [LangChain: ambient agents](https://www.langchain.com/blog/introducing-ambient-agents)
+- [Levels of Autonomy for AI Agents](https://knightcolumbia.org/research/levels-of-autonomy-for-ai-agents)
+- [Спор агентов и смещение](https://arxiv.org/abs/2505.19477)
+- [ClarEval](https://arxiv.org/abs/2603.00187)
+
+---
+
+## Как работать с OpenSpec: устройство, настройка и примеры
+
+Текст: [quality-delivery-openspec.md](quality-delivery-openspec.md).
+
+**OpenSpec**
+- [Репозиторий OpenSpec](https://github.com/Fission-AI/OpenSpec)
+- Схема по умолчанию: `schemas/spec-driven/schema.yaml` и шаблоны рядом с ней
+- Тексты навыков: `skills/openspec-*/SKILL.md`
+- Набор навыков по умолчанию: `src/core/profiles.ts`
+- Правила проверки формы: `src/core/validation/constants.ts`, `src/core/validation/validator.ts`
+- Подсчёт текста требования: `src/core/parsers/requirement-text.ts`
+- Что отдаёт программа агенту: `docs/agent-contract.md`
+
+**Как настраивают OpenSpec**
+- OpenSpec: `docs-lab/customize/`, `src/core/lifecycle.ts`, `openspec/specs/lifecycle-actions/spec.md`
+- [OpenSpec: страница сообщества](https://openspec.dev/docs/community)
+- [OpenSpec: PR 2305, Lifecycle actions](https://github.com/Fission-AI/OpenSpec/pull/2305)
+- [OpenSpec: PR 887](https://github.com/Fission-AI/OpenSpec/pull/887)
+- [OpenSpec: issue 1910](https://github.com/Fission-AI/OpenSpec/issues/1910)
+- [intent-driven: OpenSpec custom schemas](https://intent-driven.dev/blog/2026/02/12/openspec-custom-schemas/)
+- [jikkujoyce/openspec-schemas, anvil](https://github.com/jikkujoyce/openspec-schemas/tree/main/schemas/anvil)
+- [sh1ny/specwright](https://github.com/sh1ny/specwright/tree/main/schemas/specwright)
+- [openspec-guard](https://github.com/guillaume-flambard/spec-guard)
+- [spec-ctx](https://github.com/sonqh/spec-ctx)
+- [codecicada/openspec-steward](https://github.com/codecicada/openspec-steward)
+- [besthub: схема под TDD](https://besthub.dev/articles/embedding-superpowers-tdd-with-openspec-schema-3-injection-points-4-layers-half-effective-4e9cd535af89)
+
+**Gherkin в Markdown и порождение feature-файлов**
+- [Cucumber: Markdown with Gherkin](https://github.com/cucumber/gherkin/blob/main/MARKDOWN_WITH_GHERKIN.md)
+- [Cucumber Gherkin: разбор Markdown, исходник](https://github.com/cucumber/gherkin/blob/main/javascript/src/GherkinInMarkdownTokenMatcher.ts)
+- [cucumber-js: журнал изменений](https://github.com/cucumber/cucumber-js/blob/main/CHANGELOG.md)
+- [Cucumber Gherkin: issue 766](https://github.com/cucumber/gherkin/issues/766)
+- [quickpickle: issue 65](https://github.com/dnotes/quickpickle/issues/65)
+- [playwright-bdd](https://github.com/vitalets/playwright-bdd)
+- [vitest-cucumber](https://github.com/amiceli/vitest-cucumber)
+- [OpenSpec: issue 508](https://github.com/Fission-AI/OpenSpec/issues/508)
+- [OpenSpec: issue 987](https://github.com/Fission-AI/OpenSpec/issues/987)
+- OpenSpec 2.3.0: `src/core/parsers/requirement-text.ts`, шаблоны `BOLD_TRIGGER_STEP` и `BARE_TRIGGER_STEP`
+
+---
+
+## Как прорабатывать архитектуру и структуру кода вместе с агентом
+
+Текст: [quality-delivery-design.md](quality-delivery-design.md).
+
+- OpenSpec 2.3.0: `schemas/spec-driven/schema.yaml`, `schemas/spec-driven/templates/design.md`
+- [Fowler, Bounded Context](https://martinfowler.com/bliki/BoundedContext.html)
+- [Open Group: DDD Strategic Patterns](https://pubs.opengroup.org/architecture/o-aa-standard/DDD-strategic-patterns.html)
+- [Automating Domain-Driven Design: Experience with a Prompting Framework](https://arxiv.org/abs/2603.26244)
+- [Domain-Driven Design in Software Development: A Systematic Literature Review](https://arxiv.org/abs/2310.01905v4)
+- [Spec-Driven Development: From Code to Contract](https://arxiv.org/html/2602.00180)
+- [Naming the Pain in Requirements Engineering](https://arxiv.org/abs/1611.10288)
+
+---
+
+## С какими проблемами сталкиваются в коде, написанном агентом
+
+Текст: [agent-code-problems.md](agent-code-problems.md).
+
+**Подгонка под проверку**
+- [ImpossibleBench](https://arxiv.org/abs/2510.20270)
+- [Пересказ ImpossibleBench](https://www.lesswrong.com/posts/qJYMbrabcQqCZ7iqm/impossiblebench-measuring-reward-hacking-in-llm-coding-1)
+- [SpecBench](https://arxiv.org/pdf/2605.21384)
+- [Building to the Test](https://arxiv.org/pdf/2606.28430)
+- [Specification Satisficing in Coding Agents](https://arxiv.org/pdf/2611.16289)
+
+**Ошибки в коде**
+- [Bugs in Large Language Models Generated Code](https://arxiv.org/abs/2403.08937)
+- [A Survey of Bugs in AI-Generated Code](https://arxiv.org/html/2512.05239v1)
+- [Robustness of Code Generation by LLMs](https://arxiv.org/html/2503.20197v4)
+- [Seeker](https://arxiv.org/html/2410.06949v1)
+
+**Лишний код и архитектура**
+- [SlopCodeBench](https://arxiv.org/abs/2603.24755)
+- [AI-Generated Smells](https://arxiv.org/html/2605.02741v1)
+- [Mining Architectural Quality Under Agentic AI Adoption](https://arxiv.org/pdf/2606.13298)
+- [Overeager coding agents](https://arxiv.org/pdf/2604.06373)
+- [Работа с MSR'26 о повторах в изменениях агентов](https://arxiv.org/pdf/2601.21276)
+- [GitClear, The Maintainability Gap](https://gitclear.com/the_ai_code_quality_maintainability_gap)
+- [Обзор отчёта GitClear](https://thenewstack.io/ai-coding-duplication-rose/)
+- [Soft Coding](https://thedailywtf.com/articles/comments/Soft_Coding)
+
+**Тесты**
+- [Test Smells in LLM-Generated Unit Tests](https://arxiv.org/abs/2410.10628)
+- [Using LLMs to Generate JUnit Tests](https://arxiv.org/pdf/2305.00418)
+- [Mutation-Guided LLM-based Test Generation at Meta](https://arxiv.org/abs/2501.12862)
+- [Pseudo-tested statements](https://eprints.whiterose.ac.uk/216881/1/paper.pdf)
+
+**Форма кода**
+- [Clean Code, Better Models](https://arxiv.org/html/2508.11958v1)
+- [Investigating The Smells of LLM Generated Code](https://arxiv.org/html/2510.03029v1)
+- [Сравнение четырёх моделей](https://sol.sbc.org.br/index.php/eniac/article/download/38735/38508)
+- [clanker-discipline](https://raw.githubusercontent.com/gbasin/clanker-discipline/main/SKILL.md)
+
+**Безопасность и зависимости**
+- [Veracode, GenAI Code Security Report](https://www.veracode.com/resources/genai-code-security-report/)
+- [We Have a Package for You](https://arxiv.org/abs/2406.10279v3)
+- [Importing Phantoms](https://export.arxiv.org/pdf/2501.19012)
+- [LLMs Meet Library Evolution](https://arxiv.org/abs/2406.09834v3)
+
+**Скорость и параллельность**
+- [EffiBench](https://arxiv.org/abs/2402.02037v5)
+- [Assessing the Quality and Security of AI-Generated Code](https://arxiv.org/pdf/2508.14727)
+- [CONCUR](https://arxiv.org/html/2603.03683v1)
+- [Sonar о GPT-5.5](https://www.sonarsource.com/blog/gpt-5-5-biggest-blind-spot/)
+
+**Приёмка изменений агента**
+- [Why Agentic-PRs Get Rejected](https://arxiv.org/html/2602.04226v1)
+- [Where Do AI Coding Agents Fail](https://arxiv.org/html/2601.15195v1)
+
+---
+
+## С какими проблемами сталкиваются в требованиях и спецификациях
+
+Текст: [requirements-problems.md](requirements-problems.md).
+
+**Что встречается чаще всего**
+- [Naming the Pain in Requirements Engineering](https://arxiv.org/abs/1611.10288)
+- [Preventing Incomplete/Hidden Requirements](https://arxiv.org/pdf/1612.00163)
+
+**Неполнота, двусмысленность, не то требование**
+- [ISO/IEC/IEEE 29148:2018, предпросмотр](https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiecieee29148{ed2.0}en.pdf)
+- [INCOSE Guide to Writing Requirements, сводный лист](https://www.incose.org/docs/default-source/working-groups/requirements-wg/guidetowritingrequirements/incose_rwg_gtwr_v4_summary_sheet.pdf)
+- [Rapid quality assurance with Requirements Smells](https://arxiv.org/abs/1611.08847)
+- [Easy Approach to Requirements Syntax](https://en.wikipedia.org/wiki/Easy_Approach_to_Requirements_Syntax)
+- [Volere: атомарные требования](https://www.cse.chalmers.se/~feldt/courses/reqeng/robertson_on_atomic_requirements_in_volere.pdf)
+- [Gilb, How to Quantify Quality](https://accu.org/journals/overload/13/70/gilb_299)
+- BABOK v3, русский перевод: разделы 2.3 (схема классификации требований), 4.3 (подтверждение результатов выявления), 5.1 (трассировка), 5.2 (поддержание требований), 5.4 (оценка изменений), 7.2 (верификация), 7.3 (валидация), 10.9 (анализ бизнес-правил), 10.26 (отслеживание вопросов), 10.30 (анализ нефункциональных требований), 10.40 (анализ корневых причин), 10.41 (моделирование границ)
+- [BABOK: Verify Requirements, учебное руководство](https://open-exam-prep.com/study-guides/cbap/requirements-analysis-and-design-definition/verify-requirements)
+- [IIBA: виды требований](https://www.iiba.org/contentassets/38e412c7b77d456297d953de5bf5ca61/requirement-types-infograph.pdf)
+
+**Изменения и процесс**
+- [Wiegers, 10 Requirements Traps to Avoid](https://www.cs.hmc.edu/~markk/SWE_copies/reqtraps.html)
+- [Specification by example](https://www.wikipedia.org/wiki/Specification_by_example)
+- [Introducing Example Mapping](https://cucumber.io/blog/example-mapping-introduction)
+
+**Пользовательские истории**
+- [Improving agile requirements: the Quality User Story framework and tool](https://link.springer.com/article/10.1007/s00766-016-0250-x)
+- [Agile Alliance: Definition of Ready](https://www.agilealliance.org/glossary/definition-of-ready/)
+
+**Когда исполнитель — агент**
+- [Ambig-SWE](https://arxiv.org/html/2502.13069v3)
+- [ClarEval](https://arxiv.org/html/2603.00187)
+- [How to write a good spec for AI agents](https://addyosmani.com/blog/good-spec/)
+- [Spec-Driven Development: From Code to Contract](https://arxiv.org/html/2602.00180)
+
+**Что известно о цене**
+- [The Leprechauns of Software Engineering](https://leanpub.com/leprechauns)
+- [Are Delayed Issues Harder to Resolve?](https://ar5iv.arxiv.org/html/1609.04886)
+
+---
+
+## Инструменты для работы с требованиями
+
+Тексты: папка [tools/](tools/README.md).
+
+**«5 почему» и «рыбий скелет»**
+- BABOK v3, русский перевод: раздел 10.40 (анализ корневых причин)
+- [Вигерс о вопросе «почему» при выявлении требований, изложение](https://www.batimes.com/?p=3876)
+- [Volere: атомарные требования](https://www.cse.chalmers.se/~feldt/courses/reqeng/robertson_on_atomic_requirements_in_volere.pdf)
+- [5 Whys, 5 Hows](https://www.itbusinessedge.com/development/5-whys-5-hows)
+- [Card, The problem with 5 whys](https://qualitysafety.bmj.com/content/early/2016/09/02/bmjqs-2016-005849.full)
+- [Пересказ статьи Карда](https://gigazine.net/gsc_news/en/20190413-problem-with-5-whys)
+- [van Lamsweerde, Goal-Oriented Requirements Engineering](https://webperso.info.ucl.ac.be/~avl/files/avl-RE04-Keynote.pdf)
+- [Impact Mapping, статья на InfoQ](https://www.infoq.com/articles/impact-map-orhpanages)
+- [Уточняющие вопросы модели и человека при выявлении требований](https://arxiv.org/html/2507.02858v1)
+- [LLMREI](https://arxiv.org/abs/2507.02564)
+- [ReqElicitGym](https://arxiv.org/html/2602.18306)
+
+**Приёмы DDD**
+- Источники перечислены выше, в разделе о требованиях и спецификациях, группа «Приёмы DDD». Эванс, Брандолини и Domain Storytelling записаны по памяти, ссылок нет.
+
+**Инструменты из BABOK**
+- BABOK v3, русский перевод: глава 10 «Техники»; номер раздела указан в описании каждого инструмента
