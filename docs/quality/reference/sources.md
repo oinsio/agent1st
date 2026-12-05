@@ -179,6 +179,11 @@
 - [Principles behind the Agile Manifesto](https://agilemanifesto.org/principles)
 - [The 2020 Scrum Guide](https://www.scrumguides.org/scrum-guide.html)
 - [Agile Alliance: Definition of Ready](https://www.agilealliance.org/glossary/definition-of-ready/)
+- [Microsoft Engineering Playbook: Definition of Ready](https://microsoft.github.io/code-with-engineering-playbook/agile-development/team-agreements/definition-of-ready/)
+- [Atlassian: Definition of Ready](https://www.atlassian.com/agile/project-management/definition-of-ready)
+- [Scrum.org: Why isn't Definition of Ready described in the Scrum Guide](https://www.scrum.org/resources/blog/why-isnt-definition-ready-described-scrum-guide)
+- [Scrum Alliance: Pros and cons of a Definition of Ready](https://resources.scrumalliance.org/Article/pros-cons-definition-ready)
+- [Mountain Goat Software: The dangers of a Definition of Ready](https://mountaingoatsoftware.com/blog/the-dangers-of-a-definition-of-ready)
 - [GitLab Handbook: Good User Stories](https://handbook.gitlab.com/handbook/customer-experience/professional-services-engineering/professional-services-delivery-methodology/good-user-stories/)
 - [NN/g: User Story Mapping](https://www.nngroup.com/articles/user-story-mapping/)
 - [Improving agile requirements: the Quality User Story framework and tool](https://link.springer.com/article/10.1007/s00766-016-0250-x)
@@ -411,3 +416,15 @@
 
 **Инструменты из BABOK**
 - BABOK v3, русский перевод: глава 10 «Техники»; номер раздела указан в описании каждого инструмента
+
+**Условия готовности к работе и критерии готовности результата**
+- [Agile Alliance: Definition of Ready](https://www.agilealliance.org/glossary/definition-of-ready/)
+- [Agile Alliance: Definition of Done](https://www.agilealliance.org/glossary/definition-of-done/)
+- [The 2020 Scrum Guide](https://www.scrumguides.org/scrum-guide.html)
+- [Microsoft Engineering Playbook: Definition of Ready](https://microsoft.github.io/code-with-engineering-playbook/agile-development/team-agreements/definition-of-ready/)
+- [Atlassian: Definition of Ready](https://www.atlassian.com/agile/project-management/definition-of-ready)
+- [Boost: Definition of Ready for agile user stories](https://boost.co.nz/blog/2022/07/definition-of-ready-agile-user-stories)
+- [Rework: Definition of Ready, checklist and template](https://resources.rework.com/libraries/project-management/definition-of-ready)
+- [Scrum.org: Why isn't Definition of Ready described in the Scrum Guide](https://www.scrum.org/resources/blog/why-isnt-definition-ready-described-scrum-guide)
+- [Scrum Alliance: Pros and cons of a Definition of Ready](https://resources.scrumalliance.org/Article/pros-cons-definition-ready)
+- [Mountain Goat Software: The dangers of a Definition of Ready](https://mountaingoatsoftware.com/blog/the-dangers-of-a-definition-of-ready)
