@@ -6,19 +6,19 @@
 
 **Разделы.**
 
-- [Подход к качественной поставке: как писать верно без возврата к человеку](quality-delivery-approach.md)
-- [Как писать требования и спецификации вместе с агентом](quality-delivery-requirements.md)
-- [Как работать с OpenSpec: устройство, настройка и примеры](quality-delivery-openspec.md)
-- [Как прорабатывать архитектуру и структуру кода вместе с агентом](quality-delivery-design.md)
+- [Подход к качественной поставке: как писать верно без возврата к человеку](../quality-delivery-approach.md)
+- [Как писать требования и спецификации вместе с агентом](../quality-delivery-requirements.md)
+- [Как работать с OpenSpec: устройство, настройка и примеры](../quality-delivery-openspec.md)
+- [Как прорабатывать архитектуру и структуру кода вместе с агентом](../quality-delivery-design.md)
 - [С какими проблемами сталкиваются в коде, написанном агентом](agent-code-problems.md)
 - [С какими проблемами сталкиваются в требованиях и спецификациях](requirements-problems.md)
-- [Инструменты для работы с требованиями](tools/README.md)
+- [Инструменты для работы с требованиями](../tools/README.md)
 
 ---
 
 ## Подход к качественной поставке: как писать верно без возврата к человеку
 
-Текст: [quality-delivery-approach.md](quality-delivery-approach.md).
+Текст: [quality-delivery-approach.md](../quality-delivery-approach.md).
 
 **Работа с агентами**
 - [Бёкелер, Harness engineering for coding agent users](https://martinfowler.com/articles/harness-engineering.html)
@@ -96,7 +96,7 @@
 
 ## Как писать требования и спецификации вместе с агентом
 
-Текст: [quality-delivery-requirements.md](quality-delivery-requirements.md).
+Тексты: [quality-delivery-requirements.md](../quality-delivery-requirements.md) и находки к нему, [requirements-findings.md](requirements-findings.md).
 
 Источники по OpenSpec перечислены в разделе о работе с OpenSpec ниже.
 
@@ -239,7 +239,7 @@
 
 ## Как работать с OpenSpec: устройство, настройка и примеры
 
-Текст: [quality-delivery-openspec.md](quality-delivery-openspec.md).
+Текст: [quality-delivery-openspec.md](../quality-delivery-openspec.md).
 
 **OpenSpec**
 - [Репозиторий OpenSpec](https://github.com/Fission-AI/OpenSpec)
@@ -280,7 +280,7 @@
 
 ## Как прорабатывать архитектуру и структуру кода вместе с агентом
 
-Текст: [quality-delivery-design.md](quality-delivery-design.md).
+Текст: [quality-delivery-design.md](../quality-delivery-design.md).
 
 - OpenSpec 2.3.0: `schemas/spec-driven/schema.yaml`, `schemas/spec-driven/templates/design.md`
 - [Fowler, Bounded Context](https://martinfowler.com/bliki/BoundedContext.html)
@@ -391,7 +391,7 @@
 
 ## Инструменты для работы с требованиями
 
-Тексты: папка [tools/](tools/README.md).
+Тексты: папка [tools/](../tools/README.md).
 
 **«5 почему» и «рыбий скелет»**
 - BABOK v3, русский перевод: раздел 10.40 (анализ корневых причин)

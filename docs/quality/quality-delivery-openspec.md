@@ -634,4 +634,4 @@ export async function cancelOrder(orderId: OrderId): Promise<CancelResult> { …
 
 ## Источники
 
-Источники вынесены в отдельный файл: [sources.md](sources.md), раздел «Как работать с OpenSpec: устройство, настройка и примеры».
+Источники вынесены в отдельный файл: [sources.md](reference/sources.md), раздел «Как работать с OpenSpec: устройство, настройка и примеры».
