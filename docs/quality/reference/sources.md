@@ -188,6 +188,27 @@
 - [NN/g: User Story Mapping](https://www.nngroup.com/articles/user-story-mapping/)
 - [Improving agile requirements: the Quality User Story framework and tool](https://link.springer.com/article/10.1007/s00766-016-0250-x)
 
+**Зависимости между требованиями и изменениями**
+- BABOK v3, русский перевод: разделы 5.1 (трассировка требований) и 5.3 (приоритизация требований)
+- [Carlshamre и др.: An industrial survey of requirements interdependencies in software product release planning](https://csdl.computer.org/comp/proceedings/re/2001/1125/00/11250084abs.htm)
+- [Обзор видов зависимостей между требованиями, Maynooth University](https://mural.maynoothuniversity.ie/16025/1/MH_identifying.pdf)
+- [Scrum Alliance: Splitting User Stories](https://scrumalliance.org/agile-resources/select-repost-splitting-user-stories)
+- [Tackling Dependencies in User Stories](https://medium.com/agileinsider/tackling-dependencies-in-user-stories-challenges-and-techniques-9f33f2593894)
+- [Beads, трекер задач для агентов](https://github.com/steveyegge/beads)
+- [Thoughtworks Technology Radar: Beads](https://www.thoughtworks.com/en-ca/radar/tools/beads)
+- [Fuchsia: dependent changes](https://fuchsia.googlesource.com/fuchsia/+show/HEAD/docs/development/source_code/dependent_changes.md)
+- [Коммит OpenSpec с полями parent и dependsOn](https://github.zerozr99.workers.dev/Fission-AI/OpenSpec/commit/be6659cd39f7fd093e729323d6019a705ff2ee29)
+
+**Маркер требования в коде и точка входа**
+- [OpenFastTrace, руководство пользователя](https://github.com/itsallcode/openfasttrace/blob/main/doc/user_guide.md)
+- [Eclipse S-CORE: Traceability Tooling](https://eclipse-score.github.io/score/main/contribute/development/traceability_tooling.html)
+- [X-as-Code (Sphinx-needs): трассировка кода](https://x-as-code.useblocks.com/how-to-guides/trace-code/index.html)
+- [StrictDoc, PR 1972: метки в исходном коде](https://github.com/strictdoc-project/strictdoc/pull/1972/files)
+- [ReqToCode, arXiv 2603.13999](https://arxiv.org/abs/2603.13999)
+- [9.6 Million Links in Source Code Comments: Purpose, Evolution, and Decay, arXiv 1901.07440](https://arxiv.org/pdf/1901.07440)
+- [Hexagonal architecture, Википедия](https://en.wikipedia.org/wiki/Hexagonal_architecture_(software))
+- [J. M. Garrido de Paz: Hexagonal Architecture](https://jmgarridopaz.github.io/content/hexagonalarchitecture)
+
 **Приёмы DDD**
 - [Fowler, Bounded Context](https://martinfowler.com/bliki/BoundedContext.html)
 - [Open Group: DDD Strategic Patterns](https://pubs.opengroup.org/architecture/o-aa-standard/DDD-strategic-patterns.html)
