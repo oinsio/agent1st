@@ -10,3 +10,6 @@
 # Python bytecode caches
 __pycache__/
 *.pyc
+
+# Книга BABOK: защищена авторским правом, держится только локально для сверки
+BABOK-*.pdf
