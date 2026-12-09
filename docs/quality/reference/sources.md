@@ -10,6 +10,8 @@
 - [Как писать требования и спецификации вместе с агентом](../quality-delivery-requirements.md)
 - [Как работать с OpenSpec: устройство, настройка и примеры](../quality-delivery-openspec.md)
 - [Как прорабатывать архитектуру и структуру кода вместе с агентом](../quality-delivery-design.md)
+- [Справочник архитектур и приёмов](architecture-catalog.md)
+- [Справочник: встроенное качество, поток работы и улучшение процесса](flow-and-improvement.md)
 - [С какими проблемами сталкиваются в коде, написанном агентом](agent-code-problems.md)
 - [С какими проблемами сталкиваются в требованиях и спецификациях](requirements-problems.md)
 - [Инструменты для работы с требованиями](../tools/README.md)
@@ -316,6 +318,145 @@
 - [Spec-Driven Development: From Code to Contract](https://arxiv.org/html/2602.00180)
 - [Naming the Pain in Requirements Engineering](https://arxiv.org/abs/1611.10288)
 
+**Что известно про агентов и архитектуру**
+- [AI-Generated Smells](https://arxiv.org/abs/2605.02741)
+- [Architecture as Capability Equalizer for Coding Agents](https://arxiv.org/abs/2608.21747)
+- [Formal Architecture Descriptors as Navigation Primitives for AI Coding Agents](https://arxiv.org/abs/2604.13108)
+- [Agents Out of Bounds, GroundLM 2026](https://aclanthology.org/2026.groundlm-1.76.pdf) — не прочитана, известна по пересказу
+- [LLM Consortium for Software Design Refinement](https://arxiv.org/abs/2606.01490)
+- [A-SAW: The Agentic Software Architecture Workflow](https://arxiv.org/abs/2610.13647)
+- [Using LLMs in Software Design: An Empirical Study of GitHub and A Practitioner Survey](https://arxiv.org/abs/2605.01392)
+- [From Prompt to Process: сравнение каркасов разработки от спецификаций](https://arxiv.org/abs/2606.04967)
+- [A Gated Spec-Driven Workflow: An Audit-Trail Study](https://arxiv.org/abs/2611.05094)
+- [The Spec Growth Engine](https://arxiv.org/abs/2606.27045) — предложение без измерений
+
+Работы arXiv прочитаны по аннотациям.
+
+**Ограждения и обвязка**
+- [Бёкелер, Harness engineering for coding agent users](https://www.martinfowler.com/articles/harness-engineering.html)
+- [OpenAI, Harness engineering](https://openai.com/index/harness-engineering/)
+- [Thoughtworks Technology Radar: GitHub Spec Kit](https://www.thoughtworks.com/en-au/radar/languages-and-frameworks/github-spec-kit) — известен по пересказу
+
+**Новый, существующий и сгенерированный код**
+- [Osmani, Brownfield Agentic Engineering](https://addyosmani.com/blog/brownfield-agentic-engineering/)
+- [Sawinyh, Greenfield AI, Brownfield AI, and the Vibecode You Just Inherited](https://sawinyh.com/blog/greenfield-vs-brownfield-ai-codebases.md)
+- [Legacy System Modernization with Coding Agents: A Case Study](https://arxiv.org/abs/2608.28972)
+- [Safer Builders, Risky Maintainers: Breaking Changes in Human vs Agentic PRs](https://arxiv.org/abs/2603.27524)
+- [AI-native delivery for software houses and agencies](https://developertoolkit.ai/en/strategy/services-firms.md) — материал поставщика
+
+---
+
+## Справочник архитектур и приёмов
+
+Текст: [architecture-catalog.md](architecture-catalog.md). Большая часть справочника записана по памяти; здесь то, что было найдено поиском.
+
+**Разбиение на части**
+- [Parnas, On the Criteria To Be Used in Decomposing Systems into Modules](https://www.cse.sc.edu/~mgv/csce590f20/ParnasCriteria.pdf)
+- [Разбор статьи Парнаса](https://blog.acolyer.org/2016/09/05/on-the-criteria-to-be-used-in-decomposing-systems-into-modules/)
+- [Ousterhout, Modular Design, конспект лекции](https://web.stanford.edu/~ouster/cgi-bin/cs190-winter18/lecture.php%3Ftopic%3DmodularDesign)
+- [Automating Domain-Driven Design: Experience with a Prompting Framework](https://arxiv.org/abs/2603.26244)
+
+**Принципы**
+- [SOLID, обзор](https://en.wikipedia.org/wiki/SOLID)
+- [Martin, The Single Responsibility Principle](https://blog.cleancoder.com/uncle-bob/2014/05/08/SingleReponsibilityPrinciple.html)
+- [Open–closed principle, обзор](https://en.wikipedia.org/wiki/Open%E2%80%93closed_principle)
+- [Liskov substitution principle, обзор](https://en.wikipedia.org/wiki/Liskov_substitution_principle)
+- [Принципы пакетов Мартина, конспект курса](https://condor.depaul.edu/mwright1/se450/lectures/class-07-004.html) — вторичный источник, статьи Мартина не открылись
+- [Don't repeat yourself, обзор](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself)
+- [Orthogonality and the DRY Principle, интервью с Томасом и Хантом](https://www.artima.com/articles/orthogonality-and-the-dry-principle)
+- [Metz, The Wrong Abstraction](https://sandimetz.com/blog/2016/1/20/the-wrong-abstraction)
+- [Rule of three, обзор](https://en.wikipedia.org/wiki/Rule_of_three_(computer_programming))
+- [KISS principle, обзор](https://en.wikipedia.org/wiki/KISS_principle)
+- [Fowler, Yagni](https://martinfowler.com/bliki/Yagni.html)
+
+**Устройство системы**
+- [Thoughtworks, Modular monolith: a better way to build software](https://www.thoughtworks.com/en-us/insights/blog/microservices/modular-monolith-better-way-build-software)
+- [InfoQ, In defense of the monolith](https://www.infoq.com/articles/monolith-defense-part-1)
+- [Microservices vs Modular Monolith: a decision framework](https://dev.to/alaikrm/microservices-vs-modular-monolith-a-decision-framework-not-a-trend-follow-ja9)
+
+**Устройство кода и агенты**
+- [The Codebase Is the Prompt: Wolverine, Vertical Slices, and AI-Assisted Development](https://jeremydmiller.com/2026/06/04/the-codebase-is-the-prompt-wolverine-vertical-slices-and-ai-assisted-development/)
+- [Architecture for AI Agents: Which Patterns Actually Work?](https://codemyspec.com/blog/agentic-architecture)
+
+**Приложения с интерфейсом**
+- [MVVM Revisited: Exploring Design Variants of the Model-View-ViewModel Pattern](https://arxiv.org/pdf/2504.18191)
+
+**Библиотеки**
+- [Effective Rust: Understand what semantic versioning promises](https://lurklurk.org/effective-rust/semver.html)
+- [The Cutting Edge of Versioning](https://v5.chriskrycho.com/elsewhere/cutting-edge-of-versioning/)
+- [GNOME: API Stability](https://developer.gnome.org/documentation/guidelines/maintainer/api-stability.html)
+- [Kotlin API guidelines](https://kotlinlang.org/docs/_llms/api-guidelines-introduction.txt)
+- [Safer Builders, Risky Maintainers: Breaking Changes in Human vs Agentic PRs](https://arxiv.org/abs/2603.27524)
+
+**Приёмы проработки**
+- [arc42 FAQ](https://faq.arc42.org/keywords/)
+- [arc42 Quality Model](https://quality.arc42.org/)
+- [Comparing software architecture documentation models](https://dev.to/adityasatrio/comparing-software-architecture-documentation-models-and-when-to-use-them-495n)
+- [Бёкелер, Harness engineering: шаблон топологии с проверками](https://www.martinfowler.com/articles/harness-engineering.html)
+
+**Архитектурные тесты**
+- [InfoQ, Fitness functions for your architecture](https://www.infoq.com/articles/fitness-functions-architecture/)
+- [Enforcing module boundaries with ArchUnit, Spring Modulith and dependency-cruiser](https://kindatechnical.com/software-architecture/enforcing-module-boundaries-with-archunit-spring-modulith-and-dependency-cruiser.html)
+- [Architecture fitness functions](https://developertoolkit.ai/en/workflows/test/fitness-functions.md)
+
+---
+
+## Справочник: встроенное качество, поток работы и улучшение процесса
+
+Текст: [flow-and-improvement.md](flow-and-improvement.md). Работы arXiv прочитаны по аннотациям.
+
+**Агенты и поток работы**
+- [Jansen, Revisiting the Toyota Production System in the Age of AI Coding Agents](https://www.lean.org/the-lean-post/articles/revisiting-the-toyota-production-system-in-the-age-of-ai-coding-agents/)
+- [Yeret, AI Coding Made Code Review the Bottleneck](https://yuvalyeret.com/blog/ai-coding-made-code-review-the-bottleneck/)
+- [AI Writes Faster Than Humans Can Review: A Longitudinal Study of an Enterprise 2x Mandate](https://arxiv.org/abs/2607.01904)
+- [3100 Opinions on Code Review in an AI World](https://arxiv.org/abs/2607.07980)
+- [DORA 2025, State of AI-assisted Software Development](https://dora.dev/dora-report-2025/)
+- [Объявление об отчёте DORA 2025](https://cloud.google.com/blog/products/ai-machine-learning/announcing-the-2025-dora-report)
+
+**Система Toyota и бережливое производство**
+- [Toyota Production System](https://global.toyota/en/company/vision-and-philosophy/production-system/)
+- [Autonomation, обзор](https://en.wikipedia.org/wiki/Autonomation)
+- [Andon, обзор](https://en.wikipedia.org/wiki/Andon_(manufacturing))
+- [Poka-yoke, обзор](https://en.wikipedia.org/wiki/Poka-yoke)
+- [LEI: Standardized Work](https://www.lean.org/lexicon-terms/standardized-work/)
+- [LEI: Kaizen](https://www.lean.org/lexicon-terms/kaizen/)
+- [LEI: Inspection](https://www.lean.org/lexicon-terms/inspection/)
+- [Lean software development, обзор](https://en.wikipedia.org/wiki/Lean_software_development)
+- [Atwood, The Last Responsible Moment](https://blog.codinghorror.com/the-last-responsible-moment/)
+- [Value-stream mapping, обзор](https://en.wikipedia.org/wiki/Value-stream_mapping)
+- [Kanban (development), обзор](https://en.wikipedia.org/wiki/Kanban_(development))
+- [Theory of constraints, обзор](https://en.wikipedia.org/wiki/Theory_of_constraints)
+
+**Измерение и разброс**
+- [Six Sigma, обзор](https://en.wikipedia.org/wiki/Six_Sigma)
+- [DMAIC, обзор](https://en.wikipedia.org/wiki/DMAIC)
+- [Common cause and special cause, обзор](https://en.wikipedia.org/wiki/Common_cause_and_special_cause_(statistics))
+- [Control chart, обзор](https://en.wikipedia.org/wiki/Control_chart)
+- [Shewhart individuals control chart, обзор](https://en.wikipedia.org/wiki/Shewhart_individuals_control_chart)
+- [Deming on Tampering](https://curiouscat.com/management/deming/tampering)
+- [Опыт с воронкой, конспект курса по книге Деминга](https://sites.ualberta.ca/~yreshef/orga432/print/funnel.html)
+- [Tampering, блог последователей Деминга](https://www.profound-deming.com/blog-1/tampering)
+- [Wheeler, The Four Questions of Data Analysis](https://www.spcpress.com/pdf/DJW204.pdf)
+- [Pareto chart, обзор](https://en.wikipedia.org/wiki/Pareto_chart)
+- [Critical to quality, обзор](https://en.wikipedia.org/wiki/Critical_to_quality)
+- [Quality costs, обзор](https://en.wikipedia.org/wiki/Quality_costs)
+- [DORA: метрики поставки](https://dora.dev/guides/dora-metrics-four-keys/)
+- [Google SRE: Embracing Risk](https://sre.google/sre-book/embracing-risk/)
+- [Six Sigma's not for everyone](https://adtmag.com/Articles/2004/06/01/Guest-Column-Six-Sigmas-not-for-everyone.aspx)
+
+**Улучшение и разбор риска**
+- [PDCA, обзор](https://en.wikipedia.org/wiki/PDCA)
+- [W. Edwards Deming, обзор](https://en.wikipedia.org/wiki/W._Edwards_Deming)
+- [Failure mode and effects analysis, обзор](https://en.wikipedia.org/wiki/Failure_mode_and_effects_analysis)
+- [Сравнение FMEA и STPA](https://link.springer.com/article/10.1007/s11219-017-9396-0)
+- [Cynefin framework, обзор](https://en.wikipedia.org/wiki/Cynefin_framework)
+- [Checklist, обзор](https://en.wikipedia.org/wiki/Checklist)
+- [Quality function deployment, обзор](https://en.wikipedia.org/wiki/Quality_function_deployment)
+- [Personal software process, обзор](https://en.wikipedia.org/wiki/Personal_software_process)
+- [Cleanroom software engineering, обзор](https://en.wikipedia.org/wiki/Cleanroom_software_engineering)
+- [Capability Maturity Model Integration, обзор](https://en.wikipedia.org/wiki/Capability_Maturity_Model_Integration)
+- [TRIZ, обзор](https://en.wikipedia.org/wiki/TRIZ)
+
 ---
 
 ## С какими проблемами сталкиваются в коде, написанном агентом
@@ -341,6 +482,7 @@
 - [Mining Architectural Quality Under Agentic AI Adoption](https://arxiv.org/pdf/2606.13298)
 - [Overeager coding agents](https://arxiv.org/pdf/2604.06373)
 - [Работа с MSR'26 о повторах в изменениях агентов](https://arxiv.org/pdf/2601.21276)
+- [OpenAI, Harness engineering: копирование образцов и постоянная уборка](https://openai.com/index/harness-engineering/)
 - [GitClear, The Maintainability Gap](https://gitclear.com/the_ai_code_quality_maintainability_gap)
 - [Обзор отчёта GitClear](https://thenewstack.io/ai-coding-duplication-rose/)
 - [Soft Coding](https://thedailywtf.com/articles/comments/Soft_Coding)
@@ -372,6 +514,8 @@
 **Приёмка изменений агента**
 - [Why Agentic-PRs Get Rejected](https://arxiv.org/html/2602.04226v1)
 - [Where Do AI Coding Agents Fail](https://arxiv.org/html/2601.15195v1)
+- [AI Writes Faster Than Humans Can Review](https://arxiv.org/abs/2607.01904)
+- [3100 Opinions on Code Review in an AI World](https://arxiv.org/abs/2607.07980)
 
 ---
 
