@@ -394,6 +394,9 @@
 - [Comparing software architecture documentation models](https://dev.to/adityasatrio/comparing-software-architecture-documentation-models-and-when-to-use-them-495n)
 - [Бёкелер, Harness engineering: шаблон топологии с проверками](https://www.martinfowler.com/articles/harness-engineering.html)
 
+**Разведение противоположных свойств**
+- Источники перечислены ниже, в разделе «Инструменты для работы с требованиями», группа «АРИЗ».
+
 **Архитектурные тесты**
 - [InfoQ, Fitness functions for your architecture](https://www.infoq.com/articles/fitness-functions-architecture/)
 - [Enforcing module boundaries with ArchUnit, Spring Modulith and dependency-cruiser](https://kindatechnical.com/software-architecture/enforcing-module-boundaries-with-archunit-spring-modulith-and-dependency-cruiser.html)
@@ -578,6 +581,13 @@
 
 **Приёмы DDD**
 - Источники перечислены выше, в разделе о требованиях и спецификациях, группа «Приёмы DDD». Эванс, Брандолини и Domain Storytelling записаны по памяти, ссылок нет.
+
+**АРИЗ**
+- [Альтшуллер, АРИЗ-85В, текст на сайте фонда](https://www.altshuller.ru/triz/ariz85v.asp)
+- [Рубин, Основы ТРИЗ. Применение ТРИЗ в программных и информационных системах, СПбГУ, 2011](https://mpei.ru/Structure/Universe/tanpe/structure/astpc/Documents/%d0%a2%d0%a0%d0%98%d0%97.pdf)
+- [Mann, TRIZ For Software?, TRIZ Journal, 2004](https://www.metodolog.ru/triz-journal/archives/2004/10/04.pdf)
+- [Рубин, Сысоев, Применение ТРИЗ в проектировании и разработке ПО, SECR-2017, слайды](https://speakerdeck.com/secrsecr/primienieniie-triz-v-proiektirovanii-i-razrabotkie-po-mikhail-rubin-healbe-corp-dot-cee-secr-2017)
+- Найдены, но не прочитаны: [AutoTRIZ](https://arxiv.org/html/2403.13002v1), [TRIZ Agents](https://arxiv.org/html/2506.18783), [глава о противоречиях в программах, Springer](https://link.springer.com/chapter/10.1007/978-981-16-1041-7_8)
 
 **Инструменты из BABOK**
 - BABOK v3, русский перевод: глава 10 «Техники»; номер раздела указан в описании каждого инструмента
