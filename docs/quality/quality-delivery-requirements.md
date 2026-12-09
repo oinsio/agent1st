@@ -9,6 +9,8 @@
 - Устройство OpenSpec, его настройка и примеры записей: [quality-delivery-openspec.md](quality-delivery-openspec.md).
 - Проблемы требований: справочник [requirements-problems.md](reference/requirements-problems.md).
 - Памятка о проработке архитектуры и структуры кода: [quality-delivery-design.md](quality-delivery-design.md).
+- Как писать код внутри проведённых границ: [quality-delivery-development.md](quality-delivery-development.md).
+- Как обеспечивать безопасность: [quality-delivery-security.md](quality-delivery-security.md).
 - Инструменты для работы с требованиями, по одному описанию на инструмент: папка [tools/](tools/README.md).
 - Находки, на которые опирается этот текст: что делают другие, что измерено, чего найти не удалось: [requirements-findings.md](reference/requirements-findings.md).
 

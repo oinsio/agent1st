@@ -10,6 +10,8 @@
 - [Как писать требования и спецификации вместе с агентом](../quality-delivery-requirements.md)
 - [Как работать с OpenSpec: устройство, настройка и примеры](../quality-delivery-openspec.md)
 - [Как прорабатывать архитектуру и структуру кода вместе с агентом](../quality-delivery-design.md)
+- [Как писать код вместе с агентом](../quality-delivery-development.md) — источников пока нет
+- [Как обеспечивать безопасность при разработке с агентом](../quality-delivery-security.md) — источников пока нет
 - [Справочник архитектур и приёмов](architecture-catalog.md)
 - [Справочник: встроенное качество, поток работы и улучшение процесса](flow-and-improvement.md)
 - [С какими проблемами сталкиваются в коде, написанном агентом](agent-code-problems.md)
@@ -317,6 +319,14 @@
 - [Domain-Driven Design in Software Development: A Systematic Literature Review](https://arxiv.org/abs/2310.01905v4)
 - [Spec-Driven Development: From Code to Contract](https://arxiv.org/html/2602.00180)
 - [Naming the Pain in Requirements Engineering](https://arxiv.org/abs/1611.10288)
+
+**Условия выхода из проработки архитектуры**
+- [Zimmermann, A Definition of Done for Architectural Decision Making](https://ozimmer.ch/practices/2020/05/22/ADDefinitionOfDone.html)
+- [Zimmermann, A Definition of Ready for Architectural Decisions](https://ozimmer.ch/practices/2023/12/01/ADDefinitionOfReady.html)
+- [RUP, Lifecycle Architecture Milestone](https://home.iscte-iul.pt/~hro/RUPSmallProjects/core.base_rup/guidances/concepts/lifecycle_architecture_34313398.html)
+- [Fairbanks, A Risk-Driven Model for Agile Software Architecture](https://www.methodsandtools.com/archive/agilearchi.html)
+- [Pureur, Bittner, Enhancing Your "Definition of Done" Can Improve Your Minimum Viable Architecture](https://www.infoq.com/articles/definition-of-done-mva)
+- Найдены, но не прочитаны: [Plannotator, Approve an AI coding plan before execution](https://docs.plannotator.ai/learn/code-context/approve-ai-coding-plan-before-execution), [SEI, ADD 3.0](https://sei.cmu.edu/library/add-30-rethinking-drivers-and-decisions-in-the-design-process/)
 
 **Что известно про агентов и архитектуру**
 - [AI-Generated Smells](https://arxiv.org/abs/2605.02741)
