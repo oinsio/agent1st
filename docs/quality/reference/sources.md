@@ -6,12 +6,12 @@
 
 **Разделы.**
 
-- [Подход к качественной поставке: как писать верно без возврата к человеку](../quality-delivery-approach.md)
-- [Как писать требования и спецификации вместе с агентом](../quality-delivery-requirements.md)
-- [Как работать с OpenSpec: устройство, настройка и примеры](../quality-delivery-openspec.md)
-- [Как прорабатывать архитектуру и структуру кода вместе с агентом](../quality-delivery-design.md)
-- [Как писать код вместе с агентом](../quality-delivery-development.md) — источников пока нет
-- [Как обеспечивать безопасность при разработке с агентом](../quality-delivery-security.md) — источников пока нет
+- [Подход к качественной поставке: как писать верно без возврата к человеку](../00-quality-delivery-approach.md)
+- [Как писать требования и спецификации вместе с агентом](../03-quality-delivery-requirements.md)
+- [Как работать с OpenSpec: устройство, настройка и примеры](../04-quality-delivery-openspec.md)
+- [Как прорабатывать архитектуру и структуру кода вместе с агентом](../05-quality-delivery-design.md)
+- [Как писать код вместе с агентом](../06-quality-delivery-development.md) — источников пока нет
+- [Как обеспечивать безопасность при разработке с агентом](../12-quality-delivery-security.md) — источников пока нет
 - [Справочник архитектур и приёмов](architecture-catalog.md)
 - [Справочник: встроенное качество, поток работы и улучшение процесса](flow-and-improvement.md)
 - [С какими проблемами сталкиваются в коде, написанном агентом](agent-code-problems.md)
@@ -22,7 +22,7 @@
 
 ## Подход к качественной поставке: как писать верно без возврата к человеку
 
-Текст: [quality-delivery-approach.md](../quality-delivery-approach.md).
+Текст: [00-quality-delivery-approach.md](../00-quality-delivery-approach.md).
 
 **Работа с агентами**
 - [Бёкелер, Harness engineering for coding agent users](https://martinfowler.com/articles/harness-engineering.html)
@@ -100,7 +100,7 @@
 
 ## Как писать требования и спецификации вместе с агентом
 
-Тексты: [quality-delivery-requirements.md](../quality-delivery-requirements.md) и находки к нему, [requirements-findings.md](requirements-findings.md).
+Тексты: [03-quality-delivery-requirements.md](../03-quality-delivery-requirements.md) и находки к нему, [requirements-findings.md](requirements-findings.md).
 
 Источники по OpenSpec перечислены в разделе о работе с OpenSpec ниже.
 
@@ -269,7 +269,7 @@
 
 ## Как работать с OpenSpec: устройство, настройка и примеры
 
-Текст: [quality-delivery-openspec.md](../quality-delivery-openspec.md).
+Текст: [04-quality-delivery-openspec.md](../04-quality-delivery-openspec.md).
 
 **OpenSpec**
 - [Репозиторий OpenSpec](https://github.com/Fission-AI/OpenSpec)
@@ -310,7 +310,7 @@
 
 ## Как прорабатывать архитектуру и структуру кода вместе с агентом
 
-Текст: [quality-delivery-design.md](../quality-delivery-design.md).
+Текст: [05-quality-delivery-design.md](../05-quality-delivery-design.md).
 
 - OpenSpec 2.3.0: `schemas/spec-driven/schema.yaml`, `schemas/spec-driven/templates/design.md`
 - [Fowler, Bounded Context](https://martinfowler.com/bliki/BoundedContext.html)
@@ -601,6 +601,16 @@
 
 **Инструменты из BABOK**
 - BABOK v3, русский перевод: глава 10 «Техники»; номер раздела указан в описании каждого инструмента
+
+**Чек-лист**
+- [Гаванде, Боорман и др., A Checklist for Checklists, Project Check, 2010](https://www.projectcheck.org/checklist-for-checklists.html)
+- [Google, Site Reliability Engineering, глава 27: Reliable Product Launches at Scale](https://sre.google/sre-book/reliable-product-launches/)
+- [Google, Site Reliability Engineering, приложение E: Launch Coordination Checklist](https://sre.google/sre-book/launch-checklist/)
+- [Clay-Williams, Colligan, Back to basics: checklists in aviation and healthcare, BMJ Quality & Safety, 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4484042/)
+- [Akinola, Osofisan, Checklist based and Ad Hoc Code Reading Techniques, 2009](https://arxiv.org/abs/0909.4260)
+- [Luo и др., Can Terminal Agents Trust Their Own Verification?, 2026](https://arxiv.org/abs/2609.38812)
+- [Zhang и др., Rethinking Verification in Agent Harnesses, 2026](https://arxiv.org/abs/2610.34577)
+- Найдены, но не прочитаны: Гаванде, The Checklist Manifesto, 2009; [Haynes и др., 2009](https://pubmed.ncbi.nlm.nih.gov/19144931/); [Urbach и др., 2014](https://pubmed.ncbi.nlm.nih.gov/24620866/); [направляемый чек-лист для ревью кода, Empirical Software Engineering, 2022](https://link.springer.com/article/10.1007/s10664-022-10123-8)
 
 **Условия готовности к работе и критерии готовности результата**
 - [Agile Alliance: Definition of Ready](https://www.agilealliance.org/glossary/definition-of-ready/)
