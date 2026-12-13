@@ -15,10 +15,12 @@
 - [Справочник архитектур и приёмов](architecture-catalog.md)
 - [Справочник: встроенное качество, поток работы и улучшение процесса](flow-and-improvement.md)
 - [С какими проблемами сталкиваются в коде, написанном агентом](agent-code-problems.md)
+- [Справочник запахов кода и того, чем их заменять](code-smells.md)
 - [С какими проблемами сталкиваются в требованиях и спецификациях](requirements/requirements-problems.md)
 - [Справочник терминов о тестах и проверках тестов](testing/testing-terms.md)
 - [Справочник приёмов проектирования тестов по спецификации](testing/test-design-techniques.md)
 - [Справочник приёмов написания модульных тестов](testing/unit-test-patterns.md)
+- [Справочник о быстрой обратной связи от проверок](testing/fast-feedback.md)
 - [Инструменты для работы с требованиями](../tools/README.md)
 
 ---
@@ -535,6 +537,36 @@
 
 ---
 
+## Справочник запахов кода и того, чем их заменять
+
+Текст: [code-smells.md](code-smells.md).
+
+**Каталоги**
+- [Фаулер, Refactoring, второе издание, глава 3 «Bad Smells in Code»](https://www.informit.com/articles/article.aspx?p=2952392)
+- [Фаулер, каталог рефакторингов](https://refactoring.com/catalog/)
+- [Industrial Logic, Smells to Refactorings Quick Reference Guide](https://courses.cs.duke.edu/compsci308/fall19/resources/smellstorefactorings.pdf)
+- [Кериевски, каталог Refactoring to Patterns](https://www.industriallogic.com/refactoring-to-patterns/catalog/)
+- [refactoring.guru, Code Smells](https://refactoring.guru/refactoring/smells)
+- [Фаулер, AnemicDomainModel](https://martinfowler.com/bliki/AnemicDomainModel.html)
+- [Фаулер, FlagArgument](https://martinfowler.com/bliki/FlagArgument.html)
+- Brown, Malveau, McCormick, Mowbray. AntiPatterns: Refactoring Software, Architectures, and Projects in Crisis. Wiley, 1998. Книга не читалась.
+
+**Правила линтеров**
+- [PMD, правила устройства для Java](https://pmd.github.io/pmd/pmd_rules_java_design.html)
+- [detekt, правила сложности](https://detekt.dev/docs/rules/complexity/)
+- [ESLint, правила](https://eslint.org/docs/latest/rules/)
+- [ruff, правила](https://docs.astral.sh/ruff/rules/)
+- [ArchUnit, руководство](https://www.archunit.org/userguide/html/000_Index.html)
+
+**Запахи в коде агента**
+- [Investigating the Smells of LLM Generated Code](https://arxiv.org/abs/2510.03029)
+- [Santa Molison и соавторы, ESEM 2025](https://arxiv.org/abs/2508.00700)
+- [Работа Sonar о качестве кода пяти моделей](https://arxiv.org/abs/2508.14727)
+- [Работа об устойчивости кода модели](https://arxiv.org/abs/2503.20197)
+- [Zhu, Tsantalis, Rigby, 2026](https://arxiv.org/abs/2605.02741)
+- GitClear, отчёты 2025 и 2026 годов о повторах кода. Сайт не открылся, числа известны по пересказу.
+- CodeRabbit, запись декабря 2025 года о 470 запросах на слияние. Известна по прочтению записи в блоге; адрес при сборе не сохранён.
+
 ## С какими проблемами сталкиваются в требованиях и спецификациях
 
 Текст: [requirements-problems.md](requirements/requirements-problems.md).
@@ -668,6 +700,120 @@
 
 - Кент Бек. Экстремальное программирование. Разработка через тестирование. СПб.: Питер, 2017. Оригинал: Kent Beck, Test-Driven Development: By Example, 2003.
 - Джерард Месарош. Шаблоны тестирования xUnit: рефакторинг кода тестов. Оригинал: Gerard Meszaros, xUnit Test Patterns: Refactoring Test Code, 2007. Каталог шаблонов и запахов автор ведёт на [xunitpatterns.com](http://xunitpatterns.com/).
+
+## Справочник о быстрой обратной связи от проверок
+
+Текст: [fast-feedback.md](testing/fast-feedback.md).
+
+**Как устроена проверка у компаний, которые пишут код агентами**
+- [OpenAI, Harness engineering: leveraging Codex in an agent-first world](https://openai.com/index/harness-engineering/)
+- [Anthropic, Building a C compiler with a team of parallel Claudes](https://www.anthropic.com/engineering/building-c-compiler)
+- [Claude, Building verification loops in Claude Code with skills](https://claude.com/blog/building-verification-loops-in-claude-code-with-skills)
+- [Stripe, Minions, часть 1](https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents)
+- [Stripe, Minions, часть 2](https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents-part-2)
+- [The New Stack, Anthropic Claude Code verification](https://thenewstack.io/anthropic-claude-code-verification/) (не открылась)
+- [InfoQ, Claude Code creator workflow](https://www.infoq.com/news/2026/01/claude-code-creator-workflow)
+- [Бёкелер, Harness engineering for coding agent users](https://martinfowler.com/articles/harness-engineering.html)
+
+**Слои проверок и круг агента**
+- [codecentric, The bottleneck in the AI coding loop](https://www.codecentric.de/en/knowledge-hub/blog/the-bottleneck-in-the-ai-coding-loop)
+- [Stop babysitting your coding agent: give it backpressure](https://dev.to/bibryam/stop-babysitting-your-coding-agent-give-it-backpressure-3gg1)
+- [Flavio Copes, How to speed up tests for AI coding agents](https://flaviocopes.com/fast-tests-for-agents/)
+- [The New Stack, Automate AI agent verification](https://thenewstack.io/automate-ai-agent-verification/)
+- [DZone, Inner loop is eating the outer loop](https://dzone.com/articles/inner-loop-is-eating-the-outer-loop)
+- [Feedback latency is the agent's IQ](https://dev.to/tacoda/feedback-latency-is-the-agents-iq-3kjf)
+- [Code coverage best practices for agentic development](https://dev.to/arielf/code-coverage-best-practices-for-agentic-development-28hd)
+- [CircleCI, Test hooks in AI development](https://circleci.com/blog/test-hooks-ai-development)
+- [Encore, Claude Code hooks for backend checks](https://encore.dev/articles/claude-code-hooks-backend-checks)
+- [Evil Martians, Use agent hooks instead of rules in AGENTS.md](https://evilmartians.com/chronicles/stop-writing-rules-in-agents-md-use-agent-hooks-and-nano-staged-instead)
+
+**Вывод проверки для агента**
+- [HumanLayer, Context-efficient backpressure](https://www.humanlayer.dev/blog/context-efficient-backpressure)
+- [Cypress, 75% less Cypress bloat in your agent's context](https://www.cypress.io/blog/75-less-cypress-bloat-in-your-agents-context)
+- [Don't make the agent re-run the test suite to find the failure](https://dev.to/tacoda/dont-make-the-agent-re-run-the-test-suite-to-find-the-failure-427)
+- [GitHub, How we make AI coding more cost efficient](https://github.blog/engineering/how-we-make-ai-coding-more-cost-efficient-without-sacrificing-task-quality/)
+
+**Отбор тестов и потолок времени**
+- [TDAD: Test-Driven Agentic Development](https://arxiv.org/abs/2603.17973)
+- [TDFlow: Agentic Workflows for Test Driven Software Engineering](https://arxiv.org/html/2510.23761v1)
+- [When Old Meets New: Evaluating the Impact of Regression Tests on SWE Issue Resolution](https://arxiv.org/html/2510.18270v1)
+- [Rethinking the Value of Agent-Generated Tests](https://arxiv.org/html/2602.07900v2)
+- [A Survey of Vibe Coding with Large Language Models](https://arxiv.org/pdf/2510.12399)
+- [Meta, Predictive Test Selection](https://engineering.fb.com/2018/11/21/developer-tools/predictive-test-selection/)
+- [Фаулер, The Rise of Test Impact Analysis](https://martinfowler.com/articles/rise-test-impact-analysis.html)
+- [Bazel, Test encyclopedia](https://bazel.build/reference/test-encyclopedia.md)
+- [thoughtbot, Introducing Test Budget](https://thoughtbot.com/blog/introducing-test-budget)
+- [Shopify, Test Budget: time constrained CI feedback](https://shopify.engineering/test-budget-time-constrained-ci-feedback)
+- [Trunk, Slow test monitor](https://docs.trunk.io/flaky-tests/detection/slow-test-monitor)
+- [CircleCI, Smarter testing: stop running tests that don't matter](https://circleci.com/blog/smarter-testing-stop-running-tests-that-dont-matter/)
+- [Cypress, Optimizing test performance](https://docs.cypress.io/app/guides/test-performance)
+- [Nx, Test splitting techniques](https://nx.dev/blog/test-splitting-techniques)
+- [Discover, End-to-end contract testing](https://technology.discover.com/posts/end-to-end-contract-testing)
+- [The New Stack, Microservices testing cycles are too slow](https://thenewstack.io/microservices-testing-cycles-are-too-slow/)
+- [Augment Code, 12 faster testing strategies](https://augmentcode.com/guides/12-faster-testing-strategies)
+
+**Мутации и их замены**
+- [Google, Practical Mutation Testing at Scale](https://arxiv.org/abs/2102.11378v2)
+- [Meta, Mutation-Guided LLM-based Test Generation](https://arxiv.org/abs/2501.12862)
+- [Test Double, Keep your coding agent on task with mutation testing](https://testdouble.com/insights/keep-your-coding-agent-on-task-with-mutation-testing)
+- [Awesome Testing, Mutation Testing for Agent-Written Code](https://www.awesome-testing.com/2026/08/mutation-testing-for-agent-written-code)
+- [Augment Code, Mutation Testing for AI-Generated Code](https://www.augmentcode.com/guides/mutation-testing-ai-generated-code)
+- [Extreme mutation testing in practice](https://arxiv.org/pdf/2103.08480)
+- [A Comprehensive Study of Pseudo-tested Methods](https://arxiv.org/pdf/1807.05030)
+- [Descartes: A PITest Engine to Detect Pseudo-Tested Methods](https://ar5iv.arxiv.org/html/1811.03045)
+- [Maton, Kapfhammer, McMinn: pseudo-tested statements](https://mgnmtn.github.io/assets/pdf/Maton2024.pdf)
+- [Contextual Predictive Mutation Testing](https://ar5iv.labs.arxiv.org/html/2309.02389)
+- [TestSuiteBench: Coding Agents Struggle to Generate Strong Test Suites from Specifications](https://arxiv.org/html/2610.13065)
+
+**Другие меры качества тестов**
+- [Mind the Gap: The Difference Between Coverage and Mutation Score Can Guide Testing Efforts](https://arxiv.org/abs/2309.02395)
+- [Assessing Oracle Quality with Checked Coverage](https://ieeexplore.ieee.org/document/5770598)
+- [Шулер, Assessing Test Quality](https://d-nb.info/1051432480/34)
+- [State Field Coverage: A Metric for Oracle Quality](https://arxiv.org/html/2510.03071v1)
+- [A Brief Survey on Oracle-based Test Adequacy Metrics](https://arxiv.org/pdf/2212.06118)
+- [SpecStory, What is assertion coverage](https://specstory.com/learning/test-quality/assertion-coverage)
+- [On the Diffusion of Test Smells in LLM-Generated Unit Tests](https://arxiv.org/abs/2410.10628v2)
+- [Test smell detection tools on generated tests](https://link.springer.com/article/10.1007/s10664-022-10207-5)
+- [Code quality metrics that predict production bugs](https://www.cubic.dev/blog/code-quality-metrics-that-predict-production-incidents)
+
+**Показатель CRAP**
+- [Ryware, The CRAP Metric: Finding Untested Complexity in AI Code](https://ryware.dev/qa/automation/crap-metric)
+- [cargo-crap: Finding Untested Complexity in AI-Generated Rust Code](https://minikin.me/blog/cargo-crap/)
+- [crap-check, навык для агентов](https://github.com/n0an/crap-check)
+- [Crap4j FAQ](http://www.crap4j.org/faq.html) (не открылась)
+- [crap4dotnet](https://github.com/7Factor/crap4dotnet)
+- [Better Stack, The CRAP Metric](https://betterstack.com/community/guides/ai/crap-metric/)
+- [GMetrics, CRAP Metric](https://dx42.github.io/gmetrics/metrics/CrapMetric.html)
+- [Nineteen years of CRAP](https://phpunit.expert/articles/nineteen-years-of-crap.html)
+- [Запись Роберта Мартина о пороге 10](https://x.com/unclebobmartin/status/2108946115169030596)
+- [Конспект выступления Роберта Мартина о CRAP](https://github.com/osolmaz/slophammer/blob/main/docs/uncle-bob/2026-04-24-crap.md)
+- [How Uncle Bob Uses AI Coding Agents](https://blog.alexrusin.com/uncle-bob-ai-coding-agents/)
+- [Howardism, Impose values, not disciplines](https://www.howardism.dev/articles/impose-values-not-disciplines)
+
+**Сложность функции и выбор `switch`**
+- [NIST 500-235, Structured testing: a methodology using the cyclomatic complexity metric](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication500-235.pdf)
+- [SonarSource, Cognitive Complexity: a new way of measuring understandability](https://www.cis.upenn.edu/~tqmcgaha/cis3990/25fa/documents/CognitiveComplexity.pdf)
+- [An Empirical Validation of Cognitive Complexity as a Measure of Source Code Understandability](https://arxiv.org/abs/2007.12520)
+- [ESLint, правило complexity](https://eslint.org/docs/latest/rules/complexity)
+- [Qt, Coco: code metrics](https://doc.qt.io/coco/code-metrics.html)
+- [Measuring Complexity Through Execution Flow](https://www.arothuis.nl/posts/cyclomatic-complexity/)
+- [What does cyclomatic complexity actually count](https://zenn.dev/mhackit/articles/cyclomatic-complexity-explained?locale=en)
+- [Did Java just flip the switch?](https://schneide.blog/2019/03/10/did-java-just-flip-the-switch/)
+- [Refactoring, 2nd edition: summary and review](https://www.web-developpeur.com/en/library/refactoring)
+- [DevIQ, Switch Statements Code Smell](https://deviq.com/code-smells/switch-statements/)
+
+**Инструменты**
+- [StrykerJS, incremental mode](https://stryker-mutator.io/docs/stryker-js/incremental/)
+- [mutant, incremental mode](https://www.github.com/mbj/mutant/blob/main/docs/incremental.md)
+- [Mull, incremental mutation testing](https://mull.readthedocs.io/en/0.26.0/IncrementalMutationTesting.html)
+- [Mutation Testing Survey: Go, Rust, Python, TypeScript](https://illumination-k.dev/en/techblog/post/ba9eb27a-e56c-4e44-924f-4b921ef3e222)
+- [SpecStory, Incremental mutation testing in CI](https://specstory.com/learning/test-quality/diff-scoped-mutation-testing)
+- [Vitest CLI](https://vitest.dev/guide/cli.html)
+- [How Jest finds related tests](https://dev.to/srshifu/under-the-hood-how-jest-finds-related-tests-1bpo)
+- [pytest-testmon](https://www.pypi.org/project/pytest-testmon)
+- [pytest-timeout](https://pypi.org/project/pytest-timeout)
+- [Datadog, Test Impact Analysis](https://docs.datadoghq.com/tests/test_impact_analysis/)
+- [affected: запуск тестов затронутых пакетов](https://github.com/Rani367/affected)
 
 ## Инструменты для работы с требованиями
 
