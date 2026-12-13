@@ -15,7 +15,10 @@
 - [Справочник архитектур и приёмов](architecture-catalog.md)
 - [Справочник: встроенное качество, поток работы и улучшение процесса](flow-and-improvement.md)
 - [С какими проблемами сталкиваются в коде, написанном агентом](agent-code-problems.md)
-- [С какими проблемами сталкиваются в требованиях и спецификациях](requirements-problems.md)
+- [С какими проблемами сталкиваются в требованиях и спецификациях](requirements/requirements-problems.md)
+- [Справочник терминов о тестах и проверках тестов](testing/testing-terms.md)
+- [Справочник приёмов проектирования тестов по спецификации](testing/test-design-techniques.md)
+- [Справочник приёмов написания модульных тестов](testing/unit-test-patterns.md)
 - [Инструменты для работы с требованиями](../tools/README.md)
 
 ---
@@ -100,7 +103,7 @@
 
 ## Как писать требования и спецификации вместе с агентом
 
-Тексты: [03-quality-delivery-requirements.md](../03-quality-delivery-requirements.md) и находки к нему, [requirements-findings.md](requirements-findings.md).
+Тексты: [03-quality-delivery-requirements.md](../03-quality-delivery-requirements.md) и находки к нему, [requirements-findings.md](requirements/requirements-findings.md).
 
 Источники по OpenSpec перечислены в разделе о работе с OpenSpec ниже.
 
@@ -534,7 +537,7 @@
 
 ## С какими проблемами сталкиваются в требованиях и спецификациях
 
-Текст: [requirements-problems.md](requirements-problems.md).
+Текст: [requirements-problems.md](requirements/requirements-problems.md).
 
 **Что встречается чаще всего**
 - [Naming the Pain in Requirements Engineering](https://arxiv.org/abs/1611.10288)
@@ -571,6 +574,100 @@
 - [Are Delayed Issues Harder to Resolve?](https://ar5iv.arxiv.org/html/1609.04886)
 
 ---
+
+## Справочник терминов о тестах и проверках тестов
+
+Текст: [testing-terms.md](testing/testing-terms.md).
+
+**Уровни и формы набора тестов**
+- [Vocke, The Practical Test Pyramid](https://martinfowler.com/articles/practical-test-pyramid.html)
+- [Фаулер, On the Diverse And Fantastical Shapes of Testing](https://martinfowler.com/articles/2021-test-shapes.html)
+- [Фаулер, UnitTest](https://martinfowler.com/bliki/UnitTest.html)
+- [Фаулер, ContractTest](https://martinfowler.com/bliki/ContractTest.html)
+- [Фаулер, SubcutaneousTest](https://martinfowler.com/bliki/SubcutaneousTest.html)
+- [Software Engineering at Google, Testing Overview](https://abseil.io/resources/swe-book/html/ch11.html)
+- [Software Engineering at Google, Larger Testing](https://abseil.io/resources/swe-book/html/ch14.html)
+- [ISTQB, Test Levels and Test Types](https://astqb.org/2-2-test-levels-and-test-types/)
+- [Pact, Convince me](https://docs.pact.io/faq/convinceme)
+
+**Нагрузочные тесты**
+- [Grafana k6, Test types](https://grafana.com/docs/k6/latest/testing-guides/test-types/)
+- [Grafana k6, Automated performance testing](https://grafana.com/docs/k6/latest/testing-guides/automated-performance-testing/)
+
+**Работа с агентом**
+- [Are Coding Agents Generating Over-Mocked Tests?](https://arxiv.org/abs/2602.00409)
+- [Executable but Unfaithful: Mock Object, Stub, and Assertion Generation](https://arxiv.org/abs/2610.14629)
+- [Do Coverage and Mutation Scores of LLM-Generated Test Suites Correlate with Their Effectiveness?](https://arxiv.org/pdf/2607.22880)
+- [A Differential Fuzzing-Based Evaluation of Functional Equivalence in LLM-Generated Code Refactorings](https://arxiv.org/abs/2602.15761)
+- [Agentic Method for Deterministic Validation of Legacy Code Migration](https://arxiv.org/abs/2607.28271)
+- [How to spot when an AI agent weakened or deleted your tests](https://dev.to/yenpodev/how-to-spot-when-an-ai-agent-weakened-or-deleted-your-tests-265a)
+- [When AI Changes Tests to Pass: The Rewrite Failure Mode](https://pyor.review/blog/test-rewrite-failure-mode)
+- [Differential testing, SpecStory](https://specstory.com/learning/test-quality/differential-testing)
+- [Testcontainers for Integration Testing](https://qaskills.sh/blog/testcontainers-docker-integration-testing)
+- [Бёкелер, TDD inside the agent loop](https://martinfowler.com/articles/exploring-gen-ai/tdd-in-the-agent-loop.html)
+- [TDAD: Test-Driven Agentic Development](https://arxiv.org/abs/2603.17973)
+- [TDDev: Multi-Agent Test-Driven Development](https://arxiv.org/abs/2605.17242)
+- [On the Risks of using LLM-Generated Tests for Regression Testing](https://arxiv.org/abs/2610.11835)
+- [Beyond Coverage and Mutation: A Blind-Spot Analysis of LLM-Generated Unit Tests](https://arxiv.org/abs/2610.32548)
+- [Rethinking the Value of Agent-Generated Tests](https://arxiv.org/abs/2602.07900)
+- [FrontierRefactor](https://arxiv.org/abs/2610.25834)
+- [SAINT: Service-level Integration Test Generation](https://arxiv.org/abs/2511.13305)
+- [Benchmarking LLM Agents for Behaviorally Adequate Test Generation from Software Requirements](https://arxiv.org/pdf/2610.36584)
+- [A Multi-Domain Study on the Effectiveness of LLMs at Writing Property-Based Tests](https://arxiv.org/abs/2610.34487)
+- [Spec-Driven PBT](https://arxiv.org/abs/2611.15920)
+- [PBT-Bench](https://arxiv.org/abs/2605.15229)
+- [HarnessAgent](https://arxiv.org/abs/2512.03420)
+- [How Effective Are They? Exploring LLM Based Fuzz Driver Generation](https://arxiv.org/abs/2307.12469)
+- [How to Stop a Coding Agent From Weakening or Faking Tests](https://www.vincentschmalbach.com/how-to-stop-a-coding-agent-from-weakening-or-faking-tests-to-make-them-pass/)
+- [Testing for AI coding agents](https://www.xythian.com/notes/2026/02/testing-for-ai-agents/)
+- [Lecture 10. Only a Full Pipeline Run Counts as Real Verification](https://walkinglabs.github.io/learn-harness-engineering/en/lectures/lecture-10-why-end-to-end-testing-changes-results/)
+- [Claude Code best practices](https://code.claude.com/docs/en/best-practices)
+
+---
+
+## Справочник приёмов проектирования тестов по спецификации
+
+Текст: [test-design-techniques.md](testing/test-design-techniques.md).
+
+### Порядок работы и приёмы
+
+- [Аниче, Effective Software Testing, глава 2](https://livebook.manning.com/book/effective-software-testing/chapter-2)
+- [Cucumber, Introducing Example Mapping](https://cucumber.io/blog/example-mapping-introduction)
+- [ASTQB, Test Analysis and Design](https://study.astqb.org/?p=22)
+- [TechTarget, Specification-based test techniques](https://www.techtarget.com/searchsoftwarequality/tip/How-to-make-use-of-specification-based-test-techniques)
+- [Category-Partition, курс SFU](https://coursys.sfu.ca/2026sp-cmpt-473-e1/pages/CategoryPartition)
+- [Classification Tree Method](https://en.wikipedia.org/wiki/Classification_Tree_Method)
+- [NIST, Interactions involved in software failures](https://csrc.nist.gov/projects/automated-combinatorial-testing-for-software/combinatorial-methods-in-testing/interactions-involved-in-software-failures)
+- [TMAP, State Transition Testing](https://www.tmap.net/node/645)
+- [Ministry of Testing, Test Heuristics Cheat Sheet](https://www.ministryoftesting.com/articles/test-heuristics-cheat-sheet)
+- [InfoQ, риск и глубина тестирования](https://www.infoq.com/articles/resurrection-pra)
+- [Влашин, Choosing properties for property-based testing](https://fsharpforfunandprofit.com/posts/property-based-testing-2/)
+- [Splunk, How To Design Synthetic Tests with Purpose](https://www.splunk.com/en_us/blog/observability/synthetic-test-design.html)
+
+### Негативные тесты
+
+- [DZone, A complete guide to negative testing](https://dzone.com/articles/a-complete-guide-to-negative-testing-in-software-t)
+- [Misuse case](https://en.wikipedia.org/wiki/Misuse_case)
+- [Abuse case](https://en.wikipedia.org/wiki/Abuse_case)
+- [RESTifAI: LLM-Based Workflow for Reusable REST API Testing](https://arxiv.org/abs/2512.08706)
+
+### Работа с агентом
+
+- [Beyond Coverage and Mutation: A Blind-Spot Analysis of LLM-Generated Unit Tests](https://arxiv.org/html/2610.32548)
+- [Evaluating LLMs for the Generation of Unit Tests with Equivalence Partitions and Boundary Values](https://arxiv.org/abs/2505.09830)
+- [Tracking the Moving Target](https://arxiv.org/html/2504.18985v1)
+- [Generating High-Level Test Cases from Requirements using LLM: An Industry Study](https://arxiv.org/pdf/2510.03641)
+- [Validating Formal Specifications with LLM-generated Test Cases](https://arxiv.org/pdf/2510.23350)
+- [LLM-Aided Testbench Generation and Bug Detection for Finite-State Machines](https://arxiv.org/pdf/2406.17132)
+
+## Справочник приёмов написания модульных тестов
+
+Текст: [unit-test-patterns.md](testing/unit-test-patterns.md).
+
+Оба источника являются книгами. Они читались по русским переводам; файлы книг в репозиторий не входят.
+
+- Кент Бек. Экстремальное программирование. Разработка через тестирование. СПб.: Питер, 2017. Оригинал: Kent Beck, Test-Driven Development: By Example, 2003.
+- Джерард Месарош. Шаблоны тестирования xUnit: рефакторинг кода тестов. Оригинал: Gerard Meszaros, xUnit Test Patterns: Refactoring Test Code, 2007. Каталог шаблонов и запахов автор ведёт на [xunitpatterns.com](http://xunitpatterns.com/).
 
 ## Инструменты для работы с требованиями
 
