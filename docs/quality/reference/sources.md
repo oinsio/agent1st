@@ -698,6 +698,43 @@
 - [CACM, What makes a program elegant](https://cacm.acm.org/blogcacm/what-makes-a-program-elegant) (по выдаче поиска)
 - [Solita, What is elegant code, actually?](https://dev.solita.fi/2016/06/02/what-is-elegant-code.html) (по выдаче поиска)
 
+**Правка в одном месте: повторы и неполная правка**
+- [More Code, Less Reuse: Investigating Code Quality and Reviewer Sentiment towards AI-generated Pull Requests](https://arxiv.org/abs/2601.21276)
+- [GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews](https://arxiv.org/abs/2612.07307) (начало дословно, остальное пересказом)
+- [SWE Atlas: Benchmarking Coding Agents Beyond Issue Resolution](https://arxiv.org/html/2605.08366v1) (начало дословно, остальное пересказом)
+- [Does a Language Server Save Tokens for Coding Agents?](https://arxiv.org/abs/2608.13568)
+- [Kiro, Refactoring made right](https://kiro.dev/blog/refactoring-made-right/)
+- [Тянь Пань, The unmergeable agentic refactor](https://tianpan.co/blog/2026/04/23/unmergeable-agentic-refactor-multi-file-seams) (прочитана до закрытой части)
+- [CodeEcho](https://github.com/AanandRimal/CodeEcho)
+- [deja-func](https://github.com/rwrife/deja-func)
+- [jscpd](https://app.unpkg.com/jscpd@4.2.0/files/README.md) (по выдаче поиска)
+- [Холт, The Case Against DRY in the Agentic Age](https://justinholt.com/blog/the-case-against-dry-in-the-agentic-age/)
+- [CodeScene, Temporal Coupling](https://docs.enterprise.codescene.io/versions/3.1.0/guides/technical/temporal-coupling.html) (по выдаче поиска)
+- [couplingguard](https://pypi.org/project/couplingguard/) (не открылась)
+
+**Поиск готового кода**
+- [Embeddings vs. Grep: Rethinking the Dense Advantage in Code Search](https://arxiv.org/abs/2611.20455) (начало дословно, остальное пересказом)
+- [How Do Small Coding Agents Use Code Graphs and Embeddings?](https://arxiv.org/html/2610.33958v1) (начало дословно, остальное пересказом)
+- [Is Grep All You Need? How Agent Harnesses Reshape Agentic Search](https://arxiv.org/abs/2605.15184) (начало дословно, остальное пересказом; не о коде)
+- [Code Isn't Memory: A Structural Codebase Index Inside a Coding Agent](https://arxiv.org/abs/2606.22417) (начало дословно, остальное пересказом)
+- [Cursor, Improving agent with semantic search](https://cursor.com/blog/semsearch)
+- [A3-CodGen](https://arxiv.org/html/2312.05772v4) (начало дословно, остальное пересказом)
+- [TICoder](https://arxiv.org/html/2606.08135) (начало дословно, остальное пересказом)
+- [FeatLens: Feature-Guided Dynamic Code Graph Construction and Retrieval](https://arxiv.org/html/2609.26480v1)
+- [ProjAgent: Procedural Similarity Retrieval](https://arxiv.org/abs/2607.08691) (начало дословно, остальное пересказом; в справочник не вошла)
+
+**Вики о коде и граф кода**
+- [Карпати, LLM Wiki](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f)
+- [CodeWiki: Evaluating AI's Ability to Generate Holistic Documentation for Large-Scale Codebases](https://arxiv.org/html/2510.24428v3)
+- [Meta-RAG on Large Codebases Using Code Summarization](https://arxiv.org/abs/2508.02611) (начало дословно, остальное пересказом)
+- [Knowledge Compounding: An Empirical Economic Analysis of Self-Evolving Knowledge Wikis](https://arxiv.org/abs/2604.11243) (по аннотации)
+- [Обзор самообновляемых вики о коде](https://www.nocoders.com/blog/self-updating-codebase-wiki-tested/)
+- [Codebase-Memory: Tree-Sitter-Based Knowledge Graphs for LLM Code Exploration via MCP](https://arxiv.org/html/2603.27277v1) (начало дословно, остальное пересказом)
+- [CodeCompass: Navigating the Navigation Paradox in Agentic Code Intelligence](https://arxiv.org/abs/2602.20048) (начало дословно, остальное пересказом)
+- [Theory of Code Space: Do Code Agents Understand Software Architecture?](https://arxiv.org/abs/2603.00601) (начало дословно, остальное пересказом)
+- [Build-and-Find: An Effort-Aware Protocol for Evaluating Agent-Managed Codebases](https://arxiv.org/abs/2605.06136) (прочитана частично)
+- [Уэст, Code Intelligence and Code-Graph Indexing for AI Agents](https://anthonywest.co.uk/research/code-intelligence-indexing-2026-openai) (вторичный обзор)
+
 ## С какими проблемами сталкиваются в требованиях и спецификациях
 
 Текст: [requirements-problems.md](requirements/requirements-problems.md).
