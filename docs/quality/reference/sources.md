@@ -601,7 +601,7 @@
 - [Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents?](https://arxiv.org/abs/2602.11988)
 - [ContextCov](https://arxiv.org/html/2603.00822v2)
 - [Макмиллан, исследование 1650 сессий](https://arxiv.org/abs/2605.10039) (по аннотации)
-- [Guardrails Beat Guidance](https://arxiv.org/abs/2604.11088) (по аннотации)
+- [Guardrails Beat Guidance](https://arxiv.org/html/2604.11088)
 - [Is Progressive Disclosure All You Need](https://arxiv.org/abs/2607.17598) (по аннотации)
 - [Отчёт Workday о подгрузке навыков](https://arxiv.org/abs/2609.35692) (по аннотации)
 - [Разбор файлов указаний в 100 репозиториях](https://arxiv.org/html/2606.15828)
@@ -680,6 +680,19 @@
 - [Нахождение запахов кода моделями](https://arxiv.org/abs/2601.09873) (по выдаче поиска)
 - [superpowers, code-reviewer](https://raw.githubusercontent.com/obra/superpowers/main/skills/requesting-code-review/code-reviewer.md)
 - [Contrast Security, When AI reviewers cannot agree](https://www.contrastsecurity.com/security-influencers/when-ai-reviewers-cannot-agree)
+
+**Форма правила для агента**
+- [Anthropic, рекомендации по составлению запросов](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices)
+- [OpenAI, GPT-5 prompting guide](https://developers.openai.com/cookbook/examples/gpt-5/gpt-5_prompting_guide) (прочитано частично)
+- [Разбор приёма запретов в ревью кода](https://trilogyai.substack.com/p/case-study-i-tested-the-negative) (по выдаче поиска; в справочник не вошёл)
+
+**Связь сценариев с кодом и проверка соответствия спецификации**
+- [Карта примеров, изложение Мэтта Уинна](https://speakerdeck.com/mattwynne/example-mapping) (по выдаче поиска)
+- [Gherkin, слово Rule](https://docs.reqnroll.net/latest/gherkin/gherkin-reference.html) (по выдаче поиска)
+- [superpowers, задание проверяющему задачу](https://raw.githubusercontent.com/obra/superpowers/44c9b2d6e889982ac18c27d05a19fefe335194e1/skills/subagent-driven-development/task-reviewer-prompt.md) (по выдаче поиска)
+- [Qodo, разработка от спецификации](https://qodo.ai/blog/spec-driven-development-ai-coding-agents) (по выдаче поиска)
+- [Spec-Driven Development as Prescribed and as Practiced](https://arxiv.org/pdf/2608.25202) (не прочитана)
+- [A Gated Spec-Driven Workflow: An Audit-Trail Study of Coding-Agent Work](https://arxiv.org/pdf/2611.05094) (не прочитана)
 
 **Элегантный код**
 - [CACM, What makes a program elegant](https://cacm.acm.org/blogcacm/what-makes-a-program-elegant) (по выдаче поиска)
