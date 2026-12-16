@@ -16,6 +16,7 @@
 - [Справочник: встроенное качество, поток работы и улучшение процесса](flow-and-improvement.md)
 - [С какими проблемами сталкиваются в коде, написанном агентом](agent-code-problems.md)
 - [Справочник запахов кода и того, чем их заменять](code-smells.md)
+- [Справочник средств, которые ведут агента к сопровождаемому коду](agent-coding-means.md)
 - [С какими проблемами сталкиваются в требованиях и спецификациях](requirements/requirements-problems.md)
 - [Справочник терминов о тестах и проверках тестов](testing/testing-terms.md)
 - [Справочник приёмов проектирования тестов по спецификации](testing/test-design-techniques.md)
@@ -566,6 +567,123 @@
 - [Zhu, Tsantalis, Rigby, 2026](https://arxiv.org/abs/2605.02741)
 - GitClear, отчёты 2025 и 2026 годов о повторах кода. Сайт не открылся, числа известны по пересказу.
 - CodeRabbit, запись декабря 2025 года о 470 запросах на слияние. Известна по прочтению записи в блоге; адрес при сборе не сохранён.
+
+## Справочник средств, которые ведут агента к сопровождаемому коду
+
+Текст: [agent-coding-means.md](agent-coding-means.md).
+
+Пометка «по аннотации» значит, что полный текст не прочитан. Пометка «по выдаче поиска» значит, что страница не открывалась.
+
+**Обвязка агента и общие рекомендации**
+- [Бёкелер, Harness engineering for coding agent users](https://martinfowler.com/articles/harness-engineering.html)
+- [Бёкелер, Sensors for coding agents](https://martinfowler.com/articles/sensors-for-coding-agents.html)
+- [OpenAI, Harness engineering: leveraging Codex in an agent-first world](https://openai.com/index/harness-engineering/)
+- [Anthropic, Best practices for Claude Code](https://code.claude.com/docs/en/best-practices.md)
+- [Кент Бек, Augmented Coding: Beyond the Vibes](https://newsletter.kentbeck.com/p/augmented-coding-beyond-the-vibes)
+- [Уиллисон, Agentic Engineering Patterns](https://simonwillison.net/guides/agentic-engineering-patterns/)
+- [Salesforce, Maintaining Code Quality at Agent Speed: 7 Patterns](https://engineering.salesforce.com/maintaining-code-quality-at-agent-speed-7-patterns-for-agentic-engineering/)
+- [Брейниг, 10 Lessons for Agentic Coding](https://www.dbreunig.com/2026/05/04/10-lessons-for-agentic-coding.html)
+- [Рулантс, Code quality in agentic software engineering, версия 1.26](https://gist.github.com/peterroelants/69029d4100a99e22dbb7df60a14c286b) (прочитан частично; написан моделью под руководством автора, не рецензирован)
+- [How To Make Codebases AI Agents Love](https://www.aihero.dev/how-to-make-codebases-ai-agents-love)
+- [Stripe, Minions, часть 2](https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents-part-2)
+
+**Измерения о коде агента**
+- [SlopCodeBench](https://arxiv.org/abs/2603.24755)
+- [Is Agent Code Less Maintainable Than Human Code?](https://arxiv.org/abs/2606.21804) (по аннотации)
+- [Your Wish Is My Commit: Over-Compliant Refactoring in AI Coding Agents](https://arxiv.org/abs/2610.36346) (по аннотации)
+- [Lessons Outlive Their Failures: A Case Study of Rules for AI Coding Agents](https://arxiv.org/abs/2610.32578) (по аннотации)
+- [Code for Machines, Not Just Humans: Quantifying AI-Friendliness with Code Health Metrics](https://arxiv.org/abs/2601.02200) (по аннотации)
+- [From Cosmetic to Structural: A Paired Experiment on Metric-Guided Agentic Refactoring](https://arxiv.org/abs/2610.33343) (по аннотации)
+- [Beyond the 'Diff': Addressing Agentic Entropy in Agentic Software Development](https://arxiv.org/abs/2604.16323) (по аннотации; измерений нет)
+- [Trivedi, Schmitt, Does Code Cleanliness Affect Coding Agents?](https://arxiv.org/abs/2605.20049) (по пересказу)
+
+**Файл указаний агенту, правила и их подача**
+- [Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents?](https://arxiv.org/abs/2602.11988)
+- [ContextCov](https://arxiv.org/html/2603.00822v2)
+- [Макмиллан, исследование 1650 сессий](https://arxiv.org/abs/2605.10039) (по аннотации)
+- [Guardrails Beat Guidance](https://arxiv.org/abs/2604.11088) (по аннотации)
+- [Is Progressive Disclosure All You Need](https://arxiv.org/abs/2607.17598) (по аннотации)
+- [Отчёт Workday о подгрузке навыков](https://arxiv.org/abs/2609.35692) (по аннотации)
+- [Разбор файлов указаний в 100 репозиториях](https://arxiv.org/html/2606.15828)
+- [Chroma, Context Rot](https://www.trychroma.com/research/context-rot)
+- [IFScale](https://arxiv.org/abs/2507.11538) (по аннотации)
+- [Anthropic, память Claude Code](https://code.claude.com/docs/en/memory)
+- [Бёкелер, три инструмента разработки от спецификации](https://www.martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html)
+- [Kiro, steering](https://kiro.dev/docs/steering/) (по выдаче поиска)
+
+**Навыки**
+- [Vercel, AGENTS.md outperforms skills in our agent evals](https://vercel.com/blog/agents-md-outperforms-skills-in-our-agent-evals)
+- [SkillsBench](https://arxiv.org/abs/2602.12670)
+- [Huntress, замер обращения к API](https://www.huntress.com/blog/claude-fable-api-recall)
+- [Anthropic, рекомендации по написанию навыков](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices)
+- [Anthropic, skill-creator](https://raw.githubusercontent.com/anthropics/skills/main/skills/skill-creator/SKILL.md)
+- [superpowers, writing-skills](https://raw.githubusercontent.com/obra/superpowers/main/skills/writing-skills/SKILL.md)
+- [Anthropic, Equipping agents for the real world with Agent Skills](https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills)
+- [Романов, session-start hook и срабатывание навыка](https://towardsdatascience.com/a-session-start-hook-raised-claude-code-skill-firing-from-15-to-62/) (не открылась)
+
+**Образцы в кодовой базе**
+- [LegalZoom, Agent-accelerated platform migrations](https://42.legalzoom.com/agent-accelerated-platform-migrations)
+- [Spotify, Context engineering for background coding agents, часть 2](https://engineering.atspotify.com/2025/11/context-engineering-background-coding-agents-part-2)
+- [Anthropic, рекомендации по составлению запросов](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices)
+
+**Проверка формы и смысла, обходы проверок**
+- [Factory, Using linters to direct agents](https://factory.com/using-linters-to-direct-agents)
+- [Thoughtworks Radar, ast-grep](https://www.thoughtworks.com/radar/tools/ast-grep)
+- [SWE-Mutation](https://arxiv.org/html/2605.22175v1)
+- [Meta, тесты от мутаций](https://arxiv.org/abs/2501.12862) (по аннотации)
+- [Anthropic, Property-based testing](https://www.anthropic.com/research/property-based-testing)
+- [Datadog, Ephyra](https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra/)
+- [EvilGenie](https://arxiv.org/html/2511.21654v1)
+- [CR-Bench](https://arxiv.org/html/2603.11078v1)
+- [Builder.io, De-slop an AI-generated codebase](https://www.builder.io/blog/de-slop-ai-generated-codebase)
+- [Liam, AI agent lint enforcement](https://liambx.com/blog/ai-agent-lint-enforcement-lefthook-claude-code)
+- [Protect the oracle](https://developertoolkit.ai/en/workflows/test/protect-the-oracle/)
+- [Разбор пометок об отключении проверок](https://kenrinzero.github.io/ai-code-audit-taxonomy/taxonomy/notes/codified-guidance-is-insufficient/)
+- [Your coding agent will route around your rules](https://dev.to/brianrhall/your-coding-agent-will-route-around-your-rules-heres-how-to-actually-stop-it-1c82)
+
+**Инструменты агента**
+- [Serena](https://github.com/oraios/serena) и [её запуск в Docker](https://raw.githubusercontent.com/oraios/serena/main/DOCKER.md)
+- [Независимый разбор Serena](https://pantheon-org.github.io/agentic-context/analysis/oraios-serena/)
+- [cclsp](https://github.com/ktnyt/cclsp)
+- [Claude Code, справочник инструментов](https://code.claude.com/docs/en/tools-reference) и [плагины понимания кода](https://code.claude.com/docs/en/plugins/code-intelligence.md)
+- [OpenCode, LSP](https://opencode.ai/docs/lsp/)
+- [multilspy](https://github.com/microsoft/multilspy)
+- [gopls, сервер для агента](https://go.dev/gopls/features/mcp)
+- [JetBrains, mcp-jetbrains](https://github.com/JetBrains/mcp-jetbrains)
+- [VS Code, расширение lsp-mcp](https://marketplace.visualstudio.com/items?itemName=cjl.lsp-mcp)
+- [BifrostMCP](https://raw.githubusercontent.com/biegehydra/BifrostMCP/master/README.md)
+- [ast-grep, работа с агентом](https://ast-grep.github.io/advanced/prompting.html)
+- [OpenRewrite, начало работы](https://docs.openrewrite.org/running-recipes/getting-started)
+- [Aider, карта репозитория](https://aider.chat/docs/repomap.html)
+- [Context7](https://github.com/upstash/context7)
+
+**MCP, командная строка и навыки**
+- [Anthropic, Code execution with MCP](https://www.anthropic.com/engineering/code-execution-with-mcp)
+- [Anthropic, Advanced tool use](https://www.anthropic.com/engineering/advanced-tool-use)
+- [Arize, MCP vs CLI skills for agents](https://arize.com/blog/mcp-vs-cli-skills-for-agents-what-our-eval-found-and-which-you-should-use.md)
+- [Цехнер, MCP vs CLI](https://mariozechner.at/posts/2025-08-15-mcp-vs-cli/)
+- [Checkly, MCP vs CLI token efficiency](https://www.checklyhq.com/blog/mcp-vs-cli-token-efficiency/)
+
+**Ревью вторым читателем**
+- [Google, The Standard of Code Review](https://google.github.io/eng-practices/review/reviewer/standard.html)
+- [Conventional Comments](https://conventionalcomments.org/)
+- [Anthropic, Code Review](https://code.claude.com/docs/en/code-review), [настройка](https://code.claude.com/docs/en/code-review-customize.md), [запись в блоге](https://claude.com/blog/code-review)
+- [Uber, uReview](https://www.uber.com/blog/ureview/)
+- [Cursor, Building Bugbot](https://cursor.com/blog/building-bugbot)
+- [Greptile, Make LLMs shut up](https://greptile.com/blog/make-llms-shut-up)
+- [ByteDance, BitsAI-CR](https://arxiv.org/abs/2501.15134)
+- [Atlassian, RovoDev](https://arxiv.org/html/2601.01129v1)
+- [SWR-Bench](https://arxiv.org/abs/2509.01494)
+- [Ревью на другой модели](https://arxiv.org/abs/2610.01471) (по аннотации)
+- [Мягкость модели к собственным действиям](https://arxiv.org/abs/2603.04582) (по аннотации)
+- [Исследование университета Билькент о ревью моделью в компании](https://arxiv.org/abs/2412.18531)
+- [Нахождение запахов кода моделями](https://arxiv.org/abs/2601.09873) (по выдаче поиска)
+- [superpowers, code-reviewer](https://raw.githubusercontent.com/obra/superpowers/main/skills/requesting-code-review/code-reviewer.md)
+- [Contrast Security, When AI reviewers cannot agree](https://www.contrastsecurity.com/security-influencers/when-ai-reviewers-cannot-agree)
+
+**Элегантный код**
+- [CACM, What makes a program elegant](https://cacm.acm.org/blogcacm/what-makes-a-program-elegant) (по выдаче поиска)
+- [Solita, What is elegant code, actually?](https://dev.solita.fi/2016/06/02/what-is-elegant-code.html) (по выдаче поиска)
 
 ## С какими проблемами сталкиваются в требованиях и спецификациях
 
